@@ -1,0 +1,75 @@
+# Compila o Bird Isle a partir do repositório privado e publica uma release com update.json.
+# Disparo: aba Actions > "Publicar versão do jogo" > Run workflow, ou no PC:
+#   npm run publicar -- 0.3.0 "o que mudou"
+# O código privado é lido com uma deploy key só de leitura (segredo BIRD_ISLE_DEPLOY_KEY).
+# A release é criada com o token temporário do próprio Actions. Nenhum token vai para o jogo.
+name: Publicar versão do jogo
+on:
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: "Versão (ex.: 0.3.0)"
+        required: true
+      notas:
+        description: "O que mudou"
+        required: false
+        default: ""
+      ref:
+        description: "Branch, tag ou commit do bird-isle"
+        required: false
+        default: "main"
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Conferir versão
+        shell: pwsh
+        run: |
+          if ("${{ inputs.versao }}" -notmatch '^\d+\.\d+\.\d+$') { throw "Versão inválida: ${{ inputs.versao }}" }
+      - name: Baixar este repositório
+        uses: actions/checkout@v4
+        with:
+          path: releases
+      - name: Baixar o código do jogo (privado)
+        uses: actions/checkout@v4
+        with:
+          repository: firedrag1010/bird-isle
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.BIRD_ISLE_DEPLOY_KEY }}
+          path: jogo
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: jogo/package-lock.json
+      - name: Instalar dependências
+        working-directory: jogo
+        run: npm ci --no-audit --no-fund
+      - name: Empacotar o jogo
+        working-directory: jogo
+        shell: pwsh
+        run: |
+          npm pkg set version=${{ inputs.versao }}
+          npm run bundle
+          npx electron-builder --win dir --config build/publicar.config.cjs
+      - name: Publicar release
+        working-directory: jogo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/publicar.mjs --versao ${{ inputs.versao }} --pasta dist/win-unpacked --repo ${{ github.repository }} --notas "${{ inputs.notas }}" --saida ../saida --enviar
+      - name: Guardar update.json no repositório
+        working-directory: releases
+        shell: pwsh
+        run: |
+          Copy-Item ../saida/update.json update.json -Force
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add update.json
+          git commit -m "Bird Isle ${{ inputs.versao }}"
+          git push
