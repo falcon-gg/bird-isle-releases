@@ -62,7 +62,11 @@ jobs:
         working-directory: jogo
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node tools/publicar.mjs --versao ${{ inputs.versao }} --pasta dist/win-unpacked --repo ${{ github.repository }} --notas "${{ inputs.notas }}" --saida ../saida --enviar
+          VERSAO: ${{ inputs.versao }}
+          NOTAS: ${{ inputs.notas }}
+          REPO: ${{ github.repository }}
+        shell: pwsh
+        run: node tools/publicar.mjs --versao $env:VERSAO --pasta dist/win-unpacked --repo $env:REPO --notas "$env:NOTAS" --saida ../saida --enviar
       - name: Guardar update.json no repositório
         working-directory: releases
         shell: pwsh
