@@ -1,471 +1,471 @@
 {
  "jogo": "Bird Isle",
- "versao": "0.3.0",
- "data": "2026-12-19T22:14:27.437Z",
+ "versao": "1.30.0",
+ "data": "2026-12-24T19:34:00.275Z",
  "executavel": "Bird Isle.exe",
- "notas": "Mira central, mouse preso, pesca no botão esquerdo, barra de 3 espaços com a vara e Giant Owner.",
- "anterior": "0.2.0",
+ "notas": "Robô gigante com laser que corta a ilha, Adm Abuse viajando por todas as ilhas na corrente de vento, voo com fôlego, boiar na água e piquenique da ilha.",
+ "anterior": "1.29.0",
  "arquivos": [
   {
    "caminho": "Bird Isle.exe",
-   "sha256": "f64e1ac79add5c2ac13de82d07a774e5fbe3c33eabbde64129d0b48fd916b499",
+   "sha256": "72c64ea55b3a4558aa0bbafeaeec6c34e47b34c288805709cfe2a78f4d17e4e5",
    "tamanho": 250901504,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/f64e1ac79add5c2ac13de82d07a774e5fbe3c33eabbde64129d0b48fd916b499.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/72c64ea55b3a4558aa0bbafeaeec6c34e47b34c288805709cfe2a78f4d17e4e5.gz",
    "gz": true
   },
   {
    "caminho": "LICENSE.electron.txt",
    "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
    "tamanho": 1096,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d.gz",
    "gz": true
   },
   {
    "caminho": "LICENSES.chromium.html",
    "sha256": "438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888",
    "tamanho": 5716797,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/438eec3367c72097014af514ec0b7ddb3c8cc0830f7f699ab396931ed96ee888.gz",
    "gz": true
   },
   {
    "caminho": "chrome_100_percent.pak",
    "sha256": "d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5",
    "tamanho": 568479,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/d3bd0c80348ef27db06e1166f3bc2da9a3ceb18eb43ec1ea4a23bfc0fc613ab5.gz",
    "gz": true
   },
   {
    "caminho": "chrome_200_percent.pak",
    "sha256": "0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f",
    "tamanho": 927818,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/0627475518ecb15650c05a0c438ce27e84568739657f76ad6faf867b5d95ac4f.gz",
    "gz": true
   },
   {
    "caminho": "d3dcompiler_47.dll",
    "sha256": "f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56",
    "tamanho": 4753864,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/f5c95e919b4ffa1ac71049cd45b9f986d2965e6888395ca2806337985334fa56.gz",
    "gz": true
   },
   {
    "caminho": "dxcompiler.dll",
    "sha256": "1cead02f5f9e108e43756248764ca84a275757be50e659e7bf7a6e35e655ea12",
    "tamanho": 25784320,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/1cead02f5f9e108e43756248764ca84a275757be50e659e7bf7a6e35e655ea12.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/1cead02f5f9e108e43756248764ca84a275757be50e659e7bf7a6e35e655ea12.gz",
    "gz": true
   },
   {
    "caminho": "electron_wer.dll",
    "sha256": "fe6cf08d110d2abc9680d4474085d81f4bd3f07ff1bae2a386ca0c583b80f0a6",
    "tamanho": 425472,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/fe6cf08d110d2abc9680d4474085d81f4bd3f07ff1bae2a386ca0c583b80f0a6.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/fe6cf08d110d2abc9680d4474085d81f4bd3f07ff1bae2a386ca0c583b80f0a6.gz",
    "gz": true
   },
   {
    "caminho": "ffmpeg.dll",
    "sha256": "8ce8a057f52a359d65c6a2c3400b1946cac6aea89bd12b66814382dfa5724698",
    "tamanho": 3098112,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/8ce8a057f52a359d65c6a2c3400b1946cac6aea89bd12b66814382dfa5724698.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/8ce8a057f52a359d65c6a2c3400b1946cac6aea89bd12b66814382dfa5724698.gz",
    "gz": true
   },
   {
    "caminho": "icudtl.dat",
    "sha256": "e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2",
    "tamanho": 10824576,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e1ed8f674bb8449731b79cae956042da59f9ecbd37c8d3f86586a22b4836e5b2.gz",
    "gz": true
   },
   {
    "caminho": "locales/af.pak",
    "sha256": "10121e47f8fe41355dd8f4475907be7adea7f5b25459aa53c9f3ef07dafef05c",
    "tamanho": 641339,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/10121e47f8fe41355dd8f4475907be7adea7f5b25459aa53c9f3ef07dafef05c.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/10121e47f8fe41355dd8f4475907be7adea7f5b25459aa53c9f3ef07dafef05c.gz",
    "gz": true
   },
   {
    "caminho": "locales/am.pak",
    "sha256": "5150bc6cfc63844816e305b9645cb8e15587ff826a2be1d8639f2087bfb0a5da",
    "tamanho": 1037302,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/5150bc6cfc63844816e305b9645cb8e15587ff826a2be1d8639f2087bfb0a5da.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/5150bc6cfc63844816e305b9645cb8e15587ff826a2be1d8639f2087bfb0a5da.gz",
    "gz": true
   },
   {
    "caminho": "locales/ar.pak",
    "sha256": "784a63dc8584af9537b12975f948ba6db3d654c2aae21d3b74623c52bbc64ef8",
    "tamanho": 1143039,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/784a63dc8584af9537b12975f948ba6db3d654c2aae21d3b74623c52bbc64ef8.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/784a63dc8584af9537b12975f948ba6db3d654c2aae21d3b74623c52bbc64ef8.gz",
    "gz": true
   },
   {
    "caminho": "locales/bg.pak",
    "sha256": "3f9d18988748118895dc026e4f56a442f078d3a5d564000d177a52ce934346b7",
    "tamanho": 1189898,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/3f9d18988748118895dc026e4f56a442f078d3a5d564000d177a52ce934346b7.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/3f9d18988748118895dc026e4f56a442f078d3a5d564000d177a52ce934346b7.gz",
    "gz": true
   },
   {
    "caminho": "locales/bn.pak",
    "sha256": "e2d4d1c81b0218849880b01c896d1d92c2a28347860cb4d5f37d4c777e4aa7cb",
    "tamanho": 1526566,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e2d4d1c81b0218849880b01c896d1d92c2a28347860cb4d5f37d4c777e4aa7cb.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e2d4d1c81b0218849880b01c896d1d92c2a28347860cb4d5f37d4c777e4aa7cb.gz",
    "gz": true
   },
   {
    "caminho": "locales/ca.pak",
    "sha256": "e56e26373d90651c6857820cb948e81c0f011f75203ddfebb4de98acde4e5a49",
    "tamanho": 724849,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e56e26373d90651c6857820cb948e81c0f011f75203ddfebb4de98acde4e5a49.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e56e26373d90651c6857820cb948e81c0f011f75203ddfebb4de98acde4e5a49.gz",
    "gz": true
   },
   {
    "caminho": "locales/cs.pak",
    "sha256": "cdd8eb041d9e2231e737c5cacae51034d3e3935e2c33d31d216caa17e5d941ff",
    "tamanho": 753878,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/cdd8eb041d9e2231e737c5cacae51034d3e3935e2c33d31d216caa17e5d941ff.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/cdd8eb041d9e2231e737c5cacae51034d3e3935e2c33d31d216caa17e5d941ff.gz",
    "gz": true
   },
   {
    "caminho": "locales/da.pak",
    "sha256": "cdf0ea6c9f400af2374c88e50e0cd0a33d9a1ee58db797ad15f7b1ad99890a96",
    "tamanho": 674463,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/cdf0ea6c9f400af2374c88e50e0cd0a33d9a1ee58db797ad15f7b1ad99890a96.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/cdf0ea6c9f400af2374c88e50e0cd0a33d9a1ee58db797ad15f7b1ad99890a96.gz",
    "gz": true
   },
   {
    "caminho": "locales/de.pak",
    "sha256": "f2f8c9fdd2e4f964d639b9e1e981d0a2757cec382176f93b4fca451c4265cf93",
    "tamanho": 728061,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/f2f8c9fdd2e4f964d639b9e1e981d0a2757cec382176f93b4fca451c4265cf93.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/f2f8c9fdd2e4f964d639b9e1e981d0a2757cec382176f93b4fca451c4265cf93.gz",
    "gz": true
   },
   {
    "caminho": "locales/el.pak",
    "sha256": "f8e4cc68aed45935d7311bd98627fce5934ffcc151d109093de689696c890ec0",
    "tamanho": 1309811,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/f8e4cc68aed45935d7311bd98627fce5934ffcc151d109093de689696c890ec0.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/f8e4cc68aed45935d7311bd98627fce5934ffcc151d109093de689696c890ec0.gz",
    "gz": true
   },
   {
    "caminho": "locales/en-GB.pak",
    "sha256": "e2cf3bd4d2ec7f900c710346362b03bdedf0a46285fd32d9cf6b8fab373b2f20",
    "tamanho": 585046,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e2cf3bd4d2ec7f900c710346362b03bdedf0a46285fd32d9cf6b8fab373b2f20.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e2cf3bd4d2ec7f900c710346362b03bdedf0a46285fd32d9cf6b8fab373b2f20.gz",
    "gz": true
   },
   {
    "caminho": "locales/en-US.pak",
    "sha256": "de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7",
    "tamanho": 592299,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/de43db43fe0072543ab225f6d762cce3656a1639bf9e25f371fe0e80d9eabba7.gz",
    "gz": true
   },
   {
    "caminho": "locales/es-419.pak",
    "sha256": "242b283632b0c06ac9fcfb94e729e66cb8c4d66018ce30a055da915cda439748",
    "tamanho": 714513,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/242b283632b0c06ac9fcfb94e729e66cb8c4d66018ce30a055da915cda439748.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/242b283632b0c06ac9fcfb94e729e66cb8c4d66018ce30a055da915cda439748.gz",
    "gz": true
   },
   {
    "caminho": "locales/es.pak",
    "sha256": "76afec5b52d120fc66b54cadf3efff4f6614f5139df6672599b2471263813709",
    "tamanho": 710820,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/76afec5b52d120fc66b54cadf3efff4f6614f5139df6672599b2471263813709.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/76afec5b52d120fc66b54cadf3efff4f6614f5139df6672599b2471263813709.gz",
    "gz": true
   },
   {
    "caminho": "locales/et.pak",
    "sha256": "f63dba8215ab3e719e8bc0e76e5113270c16a19799e042f5b31c0b6f96431fc1",
    "tamanho": 649762,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/f63dba8215ab3e719e8bc0e76e5113270c16a19799e042f5b31c0b6f96431fc1.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/f63dba8215ab3e719e8bc0e76e5113270c16a19799e042f5b31c0b6f96431fc1.gz",
    "gz": true
   },
   {
    "caminho": "locales/fa.pak",
    "sha256": "4d70f9508c9afda53f7640a297380e3c9ea5f9826f7a07d5275b972f200660b7",
    "tamanho": 1078247,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/4d70f9508c9afda53f7640a297380e3c9ea5f9826f7a07d5275b972f200660b7.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/4d70f9508c9afda53f7640a297380e3c9ea5f9826f7a07d5275b972f200660b7.gz",
    "gz": true
   },
   {
    "caminho": "locales/fi.pak",
    "sha256": "a3e8bcb525568ba1e1908e8cc57b9e05b3ee3d9245cd74894d0fb485eb79a9a7",
    "tamanho": 663455,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/a3e8bcb525568ba1e1908e8cc57b9e05b3ee3d9245cd74894d0fb485eb79a9a7.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/a3e8bcb525568ba1e1908e8cc57b9e05b3ee3d9245cd74894d0fb485eb79a9a7.gz",
    "gz": true
   },
   {
    "caminho": "locales/fil.pak",
    "sha256": "808d6f4620a9c4fee771dfcf39f382db42e83f1e66fe206f93797b86c22dea24",
    "tamanho": 748590,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/808d6f4620a9c4fee771dfcf39f382db42e83f1e66fe206f93797b86c22dea24.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/808d6f4620a9c4fee771dfcf39f382db42e83f1e66fe206f93797b86c22dea24.gz",
    "gz": true
   },
   {
    "caminho": "locales/fr.pak",
    "sha256": "76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d",
    "tamanho": 774089,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/76e6326587d317805a05809128fdd40ab05acebd61e839933ace3c12fe18367d.gz",
    "gz": true
   },
   {
    "caminho": "locales/gu.pak",
    "sha256": "71d29958f321c014b0d36625c9e7d5af7e42e5ab2d753ecd6bceaf02b64d652d",
    "tamanho": 1508809,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/71d29958f321c014b0d36625c9e7d5af7e42e5ab2d753ecd6bceaf02b64d652d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/71d29958f321c014b0d36625c9e7d5af7e42e5ab2d753ecd6bceaf02b64d652d.gz",
    "gz": true
   },
   {
    "caminho": "locales/he.pak",
    "sha256": "16306c38e0f3915321e651b17b01f0ab8e58b92d3052c5b53ae54971cdef5358",
    "tamanho": 940970,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/16306c38e0f3915321e651b17b01f0ab8e58b92d3052c5b53ae54971cdef5358.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/16306c38e0f3915321e651b17b01f0ab8e58b92d3052c5b53ae54971cdef5358.gz",
    "gz": true
   },
   {
    "caminho": "locales/hi.pak",
    "sha256": "e55d2c94104b5e4329c5f254cf670caa6414ca1137af260e86adeff986f4292f",
    "tamanho": 1601863,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e55d2c94104b5e4329c5f254cf670caa6414ca1137af260e86adeff986f4292f.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e55d2c94104b5e4329c5f254cf670caa6414ca1137af260e86adeff986f4292f.gz",
    "gz": true
   },
   {
    "caminho": "locales/hr.pak",
    "sha256": "96506f22e560e838ae740bfd72e07ad7a484d4af2d52816a64b9b35742dbf5b3",
    "tamanho": 724777,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/96506f22e560e838ae740bfd72e07ad7a484d4af2d52816a64b9b35742dbf5b3.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/96506f22e560e838ae740bfd72e07ad7a484d4af2d52816a64b9b35742dbf5b3.gz",
    "gz": true
   },
   {
    "caminho": "locales/hu.pak",
    "sha256": "0d44b7669e37805786b3fe637f2291654c2698b8ec8b57ddec17c1cf4bea5857",
    "tamanho": 775366,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/0d44b7669e37805786b3fe637f2291654c2698b8ec8b57ddec17c1cf4bea5857.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/0d44b7669e37805786b3fe637f2291654c2698b8ec8b57ddec17c1cf4bea5857.gz",
    "gz": true
   },
   {
    "caminho": "locales/id.pak",
    "sha256": "14a0598d1c2fd9118672bfcf23dbc0c867762021ce1cb6f8ac12add2969d5b4e",
    "tamanho": 642971,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/14a0598d1c2fd9118672bfcf23dbc0c867762021ce1cb6f8ac12add2969d5b4e.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/14a0598d1c2fd9118672bfcf23dbc0c867762021ce1cb6f8ac12add2969d5b4e.gz",
    "gz": true
   },
   {
    "caminho": "locales/it.pak",
    "sha256": "6d32fa9449c74cbe000b912669c0979973f1d0aafe616d7edd7238285b735a03",
    "tamanho": 700989,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/6d32fa9449c74cbe000b912669c0979973f1d0aafe616d7edd7238285b735a03.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/6d32fa9449c74cbe000b912669c0979973f1d0aafe616d7edd7238285b735a03.gz",
    "gz": true
   },
   {
    "caminho": "locales/ja.pak",
    "sha256": "49f5b026e85bf8c449caf1dd5f0b3c7b8390438ef641ffe9db1489e7b2886b59",
    "tamanho": 853464,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/49f5b026e85bf8c449caf1dd5f0b3c7b8390438ef641ffe9db1489e7b2886b59.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/49f5b026e85bf8c449caf1dd5f0b3c7b8390438ef641ffe9db1489e7b2886b59.gz",
    "gz": true
   },
   {
    "caminho": "locales/kn.pak",
    "sha256": "cc9903cb7a98ac81c08b33d3f88e88f35b290eaf0f5eaa8fab67395b330d88f0",
    "tamanho": 1738870,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/cc9903cb7a98ac81c08b33d3f88e88f35b290eaf0f5eaa8fab67395b330d88f0.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/cc9903cb7a98ac81c08b33d3f88e88f35b290eaf0f5eaa8fab67395b330d88f0.gz",
    "gz": true
   },
   {
    "caminho": "locales/ko.pak",
    "sha256": "a59783123c869a2a8d901a05e108414573f689732e30e0809be68cc8286794ba",
    "tamanho": 730397,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/a59783123c869a2a8d901a05e108414573f689732e30e0809be68cc8286794ba.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/a59783123c869a2a8d901a05e108414573f689732e30e0809be68cc8286794ba.gz",
    "gz": true
   },
   {
    "caminho": "locales/lt.pak",
    "sha256": "2fe1400fc3e0010f30955171124c9c8bf0fbab6aaddfce967b997bdc31fa2977",
    "tamanho": 785117,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/2fe1400fc3e0010f30955171124c9c8bf0fbab6aaddfce967b997bdc31fa2977.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/2fe1400fc3e0010f30955171124c9c8bf0fbab6aaddfce967b997bdc31fa2977.gz",
    "gz": true
   },
   {
    "caminho": "locales/lv.pak",
    "sha256": "3ed091a6dbba7b8a5a4beff7191918f84ee0a7de23004d76f57826104094f02b",
    "tamanho": 782864,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/3ed091a6dbba7b8a5a4beff7191918f84ee0a7de23004d76f57826104094f02b.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/3ed091a6dbba7b8a5a4beff7191918f84ee0a7de23004d76f57826104094f02b.gz",
    "gz": true
   },
   {
    "caminho": "locales/ml.pak",
    "sha256": "6e3480887885349cd3198c2f608da25bc7722dbad7c1fba695f95e0e6d564b36",
    "tamanho": 1785503,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/6e3480887885349cd3198c2f608da25bc7722dbad7c1fba695f95e0e6d564b36.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/6e3480887885349cd3198c2f608da25bc7722dbad7c1fba695f95e0e6d564b36.gz",
    "gz": true
   },
   {
    "caminho": "locales/mr.pak",
    "sha256": "7bb875ecd2f725eb037758e261dea1d53c2c6668ccbc6b10fedbb427d0947b8d",
    "tamanho": 1481173,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/7bb875ecd2f725eb037758e261dea1d53c2c6668ccbc6b10fedbb427d0947b8d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/7bb875ecd2f725eb037758e261dea1d53c2c6668ccbc6b10fedbb427d0947b8d.gz",
    "gz": true
   },
   {
    "caminho": "locales/ms.pak",
    "sha256": "e0a46e0f40cf0c197c2a1fcb2adca421a93d2ade3d1333b99489f8b7d4a335d3",
    "tamanho": 677751,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e0a46e0f40cf0c197c2a1fcb2adca421a93d2ade3d1333b99489f8b7d4a335d3.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e0a46e0f40cf0c197c2a1fcb2adca421a93d2ade3d1333b99489f8b7d4a335d3.gz",
    "gz": true
   },
   {
    "caminho": "locales/nb.pak",
    "sha256": "754820b5f3ec2a19f5a0177026541654bba2a9394a665cd3006e049edd71881d",
    "tamanho": 643919,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/754820b5f3ec2a19f5a0177026541654bba2a9394a665cd3006e049edd71881d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/754820b5f3ec2a19f5a0177026541654bba2a9394a665cd3006e049edd71881d.gz",
    "gz": true
   },
   {
    "caminho": "locales/nl.pak",
    "sha256": "122fc0b9596008b8556822555f8831628c6e10a1f337f03ad81aa1f85f633f02",
    "tamanho": 671742,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/122fc0b9596008b8556822555f8831628c6e10a1f337f03ad81aa1f85f633f02.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/122fc0b9596008b8556822555f8831628c6e10a1f337f03ad81aa1f85f633f02.gz",
    "gz": true
   },
   {
    "caminho": "locales/pl.pak",
    "sha256": "364ac77a3f7f3aed3f42016b12a4c140dc7e89b0ff197cddfa968269a414cb62",
    "tamanho": 751664,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/364ac77a3f7f3aed3f42016b12a4c140dc7e89b0ff197cddfa968269a414cb62.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/364ac77a3f7f3aed3f42016b12a4c140dc7e89b0ff197cddfa968269a414cb62.gz",
    "gz": true
   },
   {
    "caminho": "locales/pt-BR.pak",
    "sha256": "d6a3e591d5622059e75336f106ba2bed60745752cfd650d21c3e94ab8005771c",
    "tamanho": 705460,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/d6a3e591d5622059e75336f106ba2bed60745752cfd650d21c3e94ab8005771c.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/d6a3e591d5622059e75336f106ba2bed60745752cfd650d21c3e94ab8005771c.gz",
    "gz": true
   },
   {
    "caminho": "locales/pt-PT.pak",
    "sha256": "d92f237b68afc48f2deb3b18fa9540ed5f1f234ea59a85b051d730263a5b8a57",
    "tamanho": 708341,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/d92f237b68afc48f2deb3b18fa9540ed5f1f234ea59a85b051d730263a5b8a57.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/d92f237b68afc48f2deb3b18fa9540ed5f1f234ea59a85b051d730263a5b8a57.gz",
    "gz": true
   },
   {
    "caminho": "locales/ro.pak",
    "sha256": "b350fcbbffeb948a47dc113f5ae10eec2be1b9940609b7effe33d8cdb9cb0add",
    "tamanho": 733938,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/b350fcbbffeb948a47dc113f5ae10eec2be1b9940609b7effe33d8cdb9cb0add.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/b350fcbbffeb948a47dc113f5ae10eec2be1b9940609b7effe33d8cdb9cb0add.gz",
    "gz": true
   },
   {
    "caminho": "locales/ru.pak",
    "sha256": "30e72ac33700097dbc4b6766792acdcc92b5803e1d6fc06dd4e037147c28a419",
    "tamanho": 1212171,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/30e72ac33700097dbc4b6766792acdcc92b5803e1d6fc06dd4e037147c28a419.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/30e72ac33700097dbc4b6766792acdcc92b5803e1d6fc06dd4e037147c28a419.gz",
    "gz": true
   },
   {
    "caminho": "locales/sk.pak",
    "sha256": "97ff061baeac4437c53a5d0c332f381dfd1abb212886c785ee92fa8444f6fb3f",
    "tamanho": 766398,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/97ff061baeac4437c53a5d0c332f381dfd1abb212886c785ee92fa8444f6fb3f.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/97ff061baeac4437c53a5d0c332f381dfd1abb212886c785ee92fa8444f6fb3f.gz",
    "gz": true
   },
   {
    "caminho": "locales/sl.pak",
    "sha256": "4e9d2aa291c653c0b3a92c973e1d5d1ecd1b6c1cc64b569c0ae37a28b6d46bcd",
    "tamanho": 729966,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/4e9d2aa291c653c0b3a92c973e1d5d1ecd1b6c1cc64b569c0ae37a28b6d46bcd.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/4e9d2aa291c653c0b3a92c973e1d5d1ecd1b6c1cc64b569c0ae37a28b6d46bcd.gz",
    "gz": true
   },
   {
    "caminho": "locales/sr.pak",
    "sha256": "847f575be1bb00072c1d8dad3365117b51de7ffa7ea70b09f3a76de44e804467",
    "tamanho": 1124214,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/847f575be1bb00072c1d8dad3365117b51de7ffa7ea70b09f3a76de44e804467.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/847f575be1bb00072c1d8dad3365117b51de7ffa7ea70b09f3a76de44e804467.gz",
    "gz": true
   },
   {
    "caminho": "locales/sv.pak",
    "sha256": "e0954024cca50468c5b8683372deaf51567b3cfdc775ee488c327c8f47bbb654",
    "tamanho": 654554,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e0954024cca50468c5b8683372deaf51567b3cfdc775ee488c327c8f47bbb654.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e0954024cca50468c5b8683372deaf51567b3cfdc775ee488c327c8f47bbb654.gz",
    "gz": true
   },
   {
    "caminho": "locales/sw.pak",
    "sha256": "580c759a4004ae1b15145ef6310a31965e4a99ed599572b00d7dcb077b11bc59",
    "tamanho": 692178,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/580c759a4004ae1b15145ef6310a31965e4a99ed599572b00d7dcb077b11bc59.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/580c759a4004ae1b15145ef6310a31965e4a99ed599572b00d7dcb077b11bc59.gz",
    "gz": true
   },
   {
    "caminho": "locales/ta.pak",
    "sha256": "6ef6497441c04f7dcc18caa552d961c5f22e8b369c97a6632bca6b57d6bd7876",
    "tamanho": 1773876,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/6ef6497441c04f7dcc18caa552d961c5f22e8b369c97a6632bca6b57d6bd7876.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/6ef6497441c04f7dcc18caa552d961c5f22e8b369c97a6632bca6b57d6bd7876.gz",
    "gz": true
   },
   {
    "caminho": "locales/te.pak",
    "sha256": "301a6b26e82540bc6079c1e210f575950b1dbd8c03437a7817d8446c06c755e7",
    "tamanho": 1648207,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/301a6b26e82540bc6079c1e210f575950b1dbd8c03437a7817d8446c06c755e7.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/301a6b26e82540bc6079c1e210f575950b1dbd8c03437a7817d8446c06c755e7.gz",
    "gz": true
   },
   {
    "caminho": "locales/th.pak",
    "sha256": "f8561245e20980e86ae56f05eed94769f8df92bd5def9716b2ce8bbddd271d27",
    "tamanho": 1377483,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/f8561245e20980e86ae56f05eed94769f8df92bd5def9716b2ce8bbddd271d27.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/f8561245e20980e86ae56f05eed94769f8df92bd5def9716b2ce8bbddd271d27.gz",
    "gz": true
   },
   {
    "caminho": "locales/tr.pak",
    "sha256": "86d1ee333441bb8ce2698e3df368823a1a42d54d5cf721396c60afb0ab7ae649",
    "tamanho": 706559,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/86d1ee333441bb8ce2698e3df368823a1a42d54d5cf721396c60afb0ab7ae649.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/86d1ee333441bb8ce2698e3df368823a1a42d54d5cf721396c60afb0ab7ae649.gz",
    "gz": true
   },
   {
    "caminho": "locales/uk.pak",
    "sha256": "e9d26214e799ec895304952223dd3a5d13d3041e3984378c710fef5626d4d880",
    "tamanho": 1225347,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/e9d26214e799ec895304952223dd3a5d13d3041e3984378c710fef5626d4d880.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/e9d26214e799ec895304952223dd3a5d13d3041e3984378c710fef5626d4d880.gz",
    "gz": true
   },
   {
    "caminho": "locales/ur.pak",
    "sha256": "f4d5f15daf9f3dd422f52421b93f0b5f6791a9928facb0e1b6dfd894a3814281",
    "tamanho": 1060438,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/f4d5f15daf9f3dd422f52421b93f0b5f6791a9928facb0e1b6dfd894a3814281.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/f4d5f15daf9f3dd422f52421b93f0b5f6791a9928facb0e1b6dfd894a3814281.gz",
    "gz": true
   },
   {
    "caminho": "locales/vi.pak",
    "sha256": "22fa98720da7be5e4762f2ae635e4a484204a19255a44c4ade2f3848c56e7e8e",
    "tamanho": 839414,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/22fa98720da7be5e4762f2ae635e4a484204a19255a44c4ade2f3848c56e7e8e.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/22fa98720da7be5e4762f2ae635e4a484204a19255a44c4ade2f3848c56e7e8e.gz",
    "gz": true
   },
   {
    "caminho": "locales/zh-CN.pak",
    "sha256": "fe9644a1142b457ab63322f08dbd849ee9e05cad7bd49f64296204e6ce2fdefd",
    "tamanho": 600080,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/fe9644a1142b457ab63322f08dbd849ee9e05cad7bd49f64296204e6ce2fdefd.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/fe9644a1142b457ab63322f08dbd849ee9e05cad7bd49f64296204e6ce2fdefd.gz",
    "gz": true
   },
   {
    "caminho": "locales/zh-TW.pak",
    "sha256": "ae36c4d010e0b3ce784568f34e12adb6824b997f1a9634173843e4bd3172985d",
    "tamanho": 591988,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/ae36c4d010e0b3ce784568f34e12adb6824b997f1a9634173843e4bd3172985d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/ae36c4d010e0b3ce784568f34e12adb6824b997f1a9634173843e4bd3172985d.gz",
    "gz": true
   },
   {
    "caminho": "resources.pak",
    "sha256": "41e02f83c217a9b217fe83f12b83d5d3f87d27dbead8be4e119c7c9d322db4c1",
    "tamanho": 13225326,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/41e02f83c217a9b217fe83f12b83d5d3f87d27dbead8be4e119c7c9d322db4c1.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/41e02f83c217a9b217fe83f12b83d5d3f87d27dbead8be4e119c7c9d322db4c1.gz",
    "gz": true
   },
   {
@@ -477,30 +477,30 @@
   },
   {
    "caminho": "resources/app/electron.cjs",
-   "sha256": "50838b8fe05b52ab7e1f49ae7b5de08d09d3d28d38f9d78cb69db6c4098f69bb",
-   "tamanho": 6774,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/50838b8fe05b52ab7e1f49ae7b5de08d09d3d28d38f9d78cb69db6c4098f69bb.gz",
+   "sha256": "2921f7886191083dc72e1bdac8d181245ea78b566db155e3e52b6605bc4785c1",
+   "tamanho": 8105,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/2921f7886191083dc72e1bdac8d181245ea78b566db155e3e52b6605bc4785c1.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/package.json",
-   "sha256": "d77282aef366ad1239cdf5b954730415e721bf8b536bb6bed5b23557a18bab73",
-   "tamanho": 445,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/d77282aef366ad1239cdf5b954730415e721bf8b536bb6bed5b23557a18bab73.gz",
+   "sha256": "7eddc4ba0936eaf0965c03be8419290f4e0a7a0a78d307747c674bc279475025",
+   "tamanho": 446,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/7eddc4ba0936eaf0965c03be8419290f4e0a7a0a78d307747c674bc279475025.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/preload.cjs",
-   "sha256": "93dee55b56b9f8aaa68b515d250dd34d4047b13b8eb814e576f7e7192ecbd9e7",
-   "tamanho": 416,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/93dee55b56b9f8aaa68b515d250dd34d4047b13b8eb814e576f7e7192ecbd9e7.gz",
+   "sha256": "97a4acb71e4d5344fee6e5c79e80ce8dfb1fd14916e6b3c6c2b9a3fb10ff93bd",
+   "tamanho": 493,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/97a4acb71e4d5344fee6e5c79e80ce8dfb1fd14916e6b3c6c2b9a3fb10ff93bd.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/audio/CREDITOS.md",
-   "sha256": "5f6bcda357e6fed05ebb81ee4d3336de19c2dc36905869d4c0b4a1561ff0f23d",
-   "tamanho": 1553,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/5f6bcda357e6fed05ebb81ee4d3336de19c2dc36905869d4c0b4a1561ff0f23d.gz",
+   "sha256": "dae54f0b0d539c035bbab51a615437545645fcada6fb4d96eae0a4a364697e96",
+   "tamanho": 5517,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/dae54f0b0d539c035bbab51a615437545645fcada6fb4d96eae0a4a364697e96.gz",
    "gz": true
   },
   {
@@ -522,6 +522,13 @@
    "sha256": "060d1e2b9403893c4aaff7148ea604c4bcfc6bf3e7bab44913a56429ff261a9c",
    "tamanho": 26649,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/060d1e2b9403893c4aaff7148ea604c4bcfc6bf3e7bab44913a56429ff261a9c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/chop.ogg",
+   "sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486",
+   "tamanho": 9370,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486.gz",
    "gz": true
   },
   {
@@ -567,6 +574,34 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/audio/efeitos/doorClose_1.ogg",
+   "sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb",
+   "tamanho": 18564,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/doorClose_4.ogg",
+   "sha256": "fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b",
+   "tamanho": 16902,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/doorOpen_1.ogg",
+   "sha256": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b",
+   "tamanho": 22848,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/doorOpen_2.ogg",
+   "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9",
+   "tamanho": 30280,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/audio/efeitos/dropLeather.ogg",
    "sha256": "097e1d3b74949b0145fda0519d40b7e0773ab82ec4858727f95be830927e1a45",
    "tamanho": 11695,
@@ -599,6 +634,27 @@
    "sha256": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae",
    "tamanho": 10559,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/handleCoins.ogg",
+   "sha256": "8a91f969e932df709df80ee124d86a51389eed9b67f22e5e716bc2bbf60d8dab",
+   "tamanho": 25394,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/8a91f969e932df709df80ee124d86a51389eed9b67f22e5e716bc2bbf60d8dab.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/handleCoins2.ogg",
+   "sha256": "4b857968d64f9ac9336a10ffac6694d7547e1f01566ad6857b30bc8db3ee6c32",
+   "tamanho": 13094,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/4b857968d64f9ac9336a10ffac6694d7547e1f01566ad6857b30bc8db3ee6c32.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/efeitos/metalLatch.ogg",
+   "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708",
+   "tamanho": 10208,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708.gz",
    "gz": true
   },
   {
@@ -644,6 +700,97 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-dance-field.mp3",
+   "sha256": "b870a7f47d0a0aecad67da5cfd9e18b3c0ac8174bfa3a5ea050737a59f885509",
+   "tamanho": 2196445,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/b870a7f47d0a0aecad67da5cfd9e18b3c0ac8174bfa3a5ea050737a59f885509.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-disco-bits.mp3",
+   "sha256": "1f77b6d202d89958fa40cd06c5e10fb1b01aab5f0697baf7f8fc17b60ede0458",
+   "tamanho": 3254880,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/1f77b6d202d89958fa40cd06c5e10fb1b01aab5f0697baf7f8fc17b60ede0458.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-disco.mp3",
+   "sha256": "508512a551e3cbe224b347ef3478f4f1c29a4fac9b000ba7d51f6325d5f881ba",
+   "tamanho": 4031547,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/508512a551e3cbe224b347ef3478f4f1c29a4fac9b000ba7d51f6325d5f881ba.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-funked-up.mp3",
+   "sha256": "57cd81254a0f4e068535c5421f93b586514332ad2377f81aea190dd91659fff3",
+   "tamanho": 1329549,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/57cd81254a0f4e068535c5421f93b586514332ad2377f81aea190dd91659fff3.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-funky-house.mp3",
+   "sha256": "2dac2b9ef09a6ec7c3a8fbda54f854aa976dc714f335dd329ca14631ef347967",
+   "tamanho": 2753263,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/2dac2b9ef09a6ec7c3a8fbda54f854aa976dc714f335dd329ca14631ef347967.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-funky-victory.mp3",
+   "sha256": "0f35dfca564f9851b497460c268656bc9865382647c94584f1d3bc941b014abb",
+   "tamanho": 320782,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/0f35dfca564f9851b497460c268656bc9865382647c94584f1d3bc941b014abb.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-midnight.mp3",
+   "sha256": "be0285ba239d85c47c6a0de6466123e3fe8dbc4ad4d9419ccd224ab8ea2b54fc",
+   "tamanho": 5778728,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/be0285ba239d85c47c6a0de6466123e3fe8dbc4ad4d9419ccd224ab8ea2b54fc.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-nightclub.mp3",
+   "sha256": "1f24b07f5b3718a842400e82c42dc0d47aad39e348c69abb4445d5fc1b38bb68",
+   "tamanho": 580224,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/1f24b07f5b3718a842400e82c42dc0d47aad39e348c69abb4445d5fc1b38bb68.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-party-sector.mp3",
+   "sha256": "77e1ad0bd0a7c5625a12eaa1c8099408ede6959b2ee2dbf5bace85d09a602ada",
+   "tamanho": 1925141,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/77e1ad0bd0a7c5625a12eaa1c8099408ede6959b2ee2dbf5bace85d09a602ada.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-sewer.ogg",
+   "sha256": "303d8cde0e63d6cf026bbcc6417b096b0ae8cc6e9f517d7f11839c487181f02a",
+   "tamanho": 2283075,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/303d8cde0e63d6cf026bbcc6417b096b0ae8cc6e9f517d7f11839c487181f02a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-the-rush.mp3",
+   "sha256": "25f3056aa69985f878fd70526b4661d3f0492f1c4adb1174dadea837ac265f5d",
+   "tamanho": 3356965,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/25f3056aa69985f878fd70526b4661d3f0492f1c4adb1174dadea837ac265f5d.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/abuse-winning-the-race.ogg",
+   "sha256": "5716030703559b68b1e2a158b56024f5233e282673e1c2796a6af279187dc258",
+   "tamanho": 2757534,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.7.0/5716030703559b68b1e2a158b56024f5233e282673e1c2796a6af279187dc258.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/deserto-desert-travel.ogg",
+   "sha256": "249ea9141e471697fba887326a9694580b5708ae4c9138cde3668c9171ef3902",
+   "tamanho": 518578,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/249ea9141e471697fba887326a9694580b5708ae4c9138cde3668c9171ef3902.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/audio/musica/dia-feel-good-island.ogg",
    "sha256": "694e109421e0a1d8fa88463659de00acb84a8a83dc9c899215bfd5da5dc9ae9e",
    "tamanho": 356652,
@@ -662,6 +809,20 @@
    "sha256": "87a99f62e901b8365f1b868cd53bc015d2bf9f887e4c8a89a4fad11a36a62c16",
    "tamanho": 501990,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/87a99f62e901b8365f1b868cd53bc015d2bf9f887e4c8a89a4fad11a36a62c16.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/show-asas-de-prata.mp3",
+   "sha256": "cfb68fbce0a5f53e59fa20cf5b8df14e1a1323498f70af97d00c37ca2ca46219",
+   "tamanho": 1739546,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/cfb68fbce0a5f53e59fa20cf5b8df14e1a1323498f70af97d00c37ca2ca46219.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/audio/musica/show-penas-de-neon.mp3",
+   "sha256": "4c55bc9fced6a205a09eb3619d447ccc94138c0f2677365870c1f5fc82eb3466",
+   "tamanho": 2083526,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/4c55bc9fced6a205a09eb3619d447ccc94138c0f2677365870c1f5fc82eb3466.gz",
    "gz": true
   },
   {
@@ -721,6 +882,13 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/birds/FalcaoElmo.glb",
+   "sha256": "e23425ff42f6f3681b6e854cfa4e765d9bba2243e78ceec22c2002908c9db719",
+   "tamanho": 481356,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/e23425ff42f6f3681b6e854cfa4e765d9bba2243e78ceec22c2002908c9db719.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/birds/Owl.glb",
    "sha256": "f9eb3b00cf9ceca25cd550270b4cb7844c727e6bb61a449d395d09d77b5d3ca6",
    "tamanho": 381316,
@@ -746,6 +914,13 @@
    "sha256": "720cc40c7754570b31e88f245da5b4b1acb4940307fa97c5f08c7d1febafd867",
    "tamanho": 397088,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/720cc40c7754570b31e88f245da5b4b1acb4940307fa97c5f08c7d1febafd867.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/birds/PapagaioPirata.glb",
+   "sha256": "8405bd365f366524e3578dbb24eab23b74d73492569fad7d7c1a856bdb4986df",
+   "tamanho": 446424,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/8405bd365f366524e3578dbb24eab23b74d73492569fad7d7c1a856bdb4986df.gz",
    "gz": true
   },
   {
@@ -805,101 +980,178 @@
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Brasil.glb",
-   "sha256": "64340e075c54874a9620a6a643c07282d597e0df5c7a010095a5181bbeaf51af",
-   "tamanho": 6966108,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/64340e075c54874a9620a6a643c07282d597e0df5c7a010095a5181bbeaf51af.gz",
+   "caminho": "resources/app/web/assets/models/ferramentas/Picareta.glb",
+   "sha256": "f34dd835570dad61bbd1a865dedd53c8a5c0836c7ff967c03528f8ba24cb88bd",
+   "tamanho": 13404,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/f34dd835570dad61bbd1a865dedd53c8a5c0836c7ff967c03528f8ba24cb88bd.gz",
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Floresta01.glb",
-   "sha256": "c41ba6a0c725eb16d840a469796c0dad865173a5111d6bab78ceeb2f96f306ca",
-   "tamanho": 6826804,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/c41ba6a0c725eb16d840a469796c0dad865173a5111d6bab78ceeb2f96f306ca.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Floresta02.glb",
-   "sha256": "f798efae4bee01d5f27ac4085e5133493f8f00967652ce3e8868753c90d4710f",
-   "tamanho": 6394320,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/f798efae4bee01d5f27ac4085e5133493f8f00967652ce3e8868753c90d4710f.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Floresta03.glb",
-   "sha256": "0669ea4006c08c17462451e90105daf6a206d1fe540436027969905255dbe84c",
-   "tamanho": 7138416,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/0669ea4006c08c17462451e90105daf6a206d1fe540436027969905255dbe84c.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Gelo01.glb",
-   "sha256": "a9b80563b112e147580e26e64470469594fe54f96a196f1ebb01cf85982f0d77",
-   "tamanho": 5056772,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/a9b80563b112e147580e26e64470469594fe54f96a196f1ebb01cf85982f0d77.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Gelo02.glb",
-   "sha256": "447d9f60f6c77937882990c635521339277ad440995cb1a161081b20122babae",
-   "tamanho": 4108616,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/447d9f60f6c77937882990c635521339277ad440995cb1a161081b20122babae.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Gelo03.glb",
-   "sha256": "5b97a74b68b6352ff71cc6f11104a22a7d4da79c760d2f712a2a9e2b961479d1",
-   "tamanho": 4456564,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/5b97a74b68b6352ff71cc6f11104a22a7d4da79c760d2f712a2a9e2b961479d1.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Gelo04.glb",
-   "sha256": "d7889a4366b9a3442dd650c444b0ae73d8fbdfd0e13caae84773dfddcc39c649",
-   "tamanho": 4234268,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/d7889a4366b9a3442dd650c444b0ae73d8fbdfd0e13caae84773dfddcc39c649.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Gelo05.glb",
-   "sha256": "6fe25623d394cd5f67a044407e229b6abfc166d47ade2dae5241ea48495c39e4",
-   "tamanho": 4649824,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/6fe25623d394cd5f67a044407e229b6abfc166d47ade2dae5241ea48495c39e4.gz",
-   "gz": true
-  },
-  {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Lagoa01.glb",
+   "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa01.glb",
    "sha256": "2aaa8b7b4d355accff66a284b79ec2e9aa50d2442e681b4da988d13f024b5693",
    "tamanho": 4146164,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/2aaa8b7b4d355accff66a284b79ec2e9aa50d2442e681b4da988d13f024b5693.gz",
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Lagoa02.glb",
+   "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa02.glb",
    "sha256": "baaaca99551f949e66a73f543287c4add536d2cfd13937341e7e19a76e646673",
    "tamanho": 3630560,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/baaaca99551f949e66a73f543287c4add536d2cfd13937341e7e19a76e646673.gz",
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Lagoa03.glb",
+   "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa03.glb",
    "sha256": "bb54f61a10d817d7688004218608056fca8365e25eecfed381a9bd17b458be23",
    "tamanho": 4089920,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/bb54f61a10d817d7688004218608056fca8365e25eecfed381a9bd17b458be23.gz",
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_MeiaLua.glb",
-   "sha256": "48994341c5f51aa278c7894a82277e08ad00f643f83741ece451feeeac43a037",
-   "tamanho": 5312112,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/48994341c5f51aa278c7894a82277e08ad00f643f83741ece451feeeac43a037.gz",
+   "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa04.glb",
+   "sha256": "0319a7dfe88a24b3398b83ed77755fcb132b9f8ac5f11b933aca38a85beb2416",
+   "tamanho": 4203568,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.9.0/0319a7dfe88a24b3398b83ed77755fcb132b9f8ac5f11b933aca38a85beb2416.gz",
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/models/ilha/Ilha_Sol.glb",
-   "sha256": "e23076fab01b430d7d3938db9c4c8d37c7bcd05df08836c068eabb330414c3d8",
-   "tamanho": 4201596,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/e23076fab01b430d7d3938db9c4c8d37c7bcd05df08836c068eabb330414c3d8.gz",
+   "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Sol.glb",
+   "sha256": "9c4e393a25160ea2bd37c6cbe3ac84f429d4b2617324ab1386c181b70495f0a0",
+   "tamanho": 4310056,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/9c4e393a25160ea2bd37c6cbe3ac84f429d4b2617324ab1386c181b70495f0a0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Brasil.glb",
+   "sha256": "64340e075c54874a9620a6a643c07282d597e0df5c7a010095a5181bbeaf51af",
+   "tamanho": 6966108,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/64340e075c54874a9620a6a643c07282d597e0df5c7a010095a5181bbeaf51af.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Floresta01.glb",
+   "sha256": "c41ba6a0c725eb16d840a469796c0dad865173a5111d6bab78ceeb2f96f306ca",
+   "tamanho": 6826804,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/c41ba6a0c725eb16d840a469796c0dad865173a5111d6bab78ceeb2f96f306ca.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Floresta02.glb",
+   "sha256": "f798efae4bee01d5f27ac4085e5133493f8f00967652ce3e8868753c90d4710f",
+   "tamanho": 6394320,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/f798efae4bee01d5f27ac4085e5133493f8f00967652ce3e8868753c90d4710f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Floresta03.glb",
+   "sha256": "0669ea4006c08c17462451e90105daf6a206d1fe540436027969905255dbe84c",
+   "tamanho": 7138416,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/0669ea4006c08c17462451e90105daf6a206d1fe540436027969905255dbe84c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_MeiaLua.glb",
+   "sha256": "0ceccdea462e26e21c419dac60d4b2f866a642994f0ecf92168cd3e930c2928f",
+   "tamanho": 5585312,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/0ceccdea462e26e21c419dac60d4b2f866a642994f0ecf92168cd3e930c2928f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo01.glb",
+   "sha256": "a9b80563b112e147580e26e64470469594fe54f96a196f1ebb01cf85982f0d77",
+   "tamanho": 5056772,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/a9b80563b112e147580e26e64470469594fe54f96a196f1ebb01cf85982f0d77.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo02.glb",
+   "sha256": "447d9f60f6c77937882990c635521339277ad440995cb1a161081b20122babae",
+   "tamanho": 4108616,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/447d9f60f6c77937882990c635521339277ad440995cb1a161081b20122babae.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo03.glb",
+   "sha256": "5b97a74b68b6352ff71cc6f11104a22a7d4da79c760d2f712a2a9e2b961479d1",
+   "tamanho": 4456564,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/5b97a74b68b6352ff71cc6f11104a22a7d4da79c760d2f712a2a9e2b961479d1.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo04.glb",
+   "sha256": "d7889a4366b9a3442dd650c444b0ae73d8fbdfd0e13caae84773dfddcc39c649",
+   "tamanho": 4234268,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/d7889a4366b9a3442dd650c444b0ae73d8fbdfd0e13caae84773dfddcc39c649.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo05.glb",
+   "sha256": "6fe25623d394cd5f67a044407e229b6abfc166d47ade2dae5241ea48495c39e4",
+   "tamanho": 4649824,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/6fe25623d394cd5f67a044407e229b6abfc166d47ade2dae5241ea48495c39e4.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono01.glb",
+   "sha256": "4177566993843a512009d838d13961998e99dfef7d735b744a1b715302ecbf17",
+   "tamanho": 5285804,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/4177566993843a512009d838d13961998e99dfef7d735b744a1b715302ecbf17.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono02.glb",
+   "sha256": "058b6f16ff19b97cadacc267feeff7b3c24f99d5df69b8d6ad2c6bcdf9a281fb",
+   "tamanho": 4004420,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/058b6f16ff19b97cadacc267feeff7b3c24f99d5df69b8d6ad2c6bcdf9a281fb.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono03.glb",
+   "sha256": "edafe8564541258763f99d974748fbf4ea6f536c8544352db73ad3940a2b4dca",
+   "tamanho": 4291292,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/edafe8564541258763f99d974748fbf4ea6f536c8544352db73ad3940a2b4dca.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono04.glb",
+   "sha256": "fa8493dc142430504d0057874eab7fde20566b533f3ed63aac13998db71d1e0a",
+   "tamanho": 4123492,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/fa8493dc142430504d0057874eab7fde20566b533f3ed63aac13998db71d1e0a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono05.glb",
+   "sha256": "d37b0c87923abe87f13c8e2365090f11338b8e0c76242dfa90fcb8b46cca000f",
+   "tamanho": 4531868,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/d37b0c87923abe87f13c8e2365090f11338b8e0c76242dfa90fcb8b46cca000f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/ilha/Outono/outono.json",
+   "sha256": "abb1b47b2e51de055cc773c2a1c32d5ad09e9d50521d5fe30a41c5fd47a12a28",
+   "tamanho": 15858,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/abb1b47b2e51de055cc773c2a1c32d5ad09e9d50521d5fe30a41c5fd47a12a28.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/itens/Capacete.glb",
+   "sha256": "f4dc6606e70988c93d6463f86c721c7edd4d89ba82711cde121ab6ea0359fa6e",
+   "tamanho": 7880,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.6.0/f4dc6606e70988c93d6463f86c721c7edd4d89ba82711cde121ab6ea0359fa6e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/itens/Gemas.glb",
+   "sha256": "e5eaa73e82eaea8002e49842583692339497beeadb00026c2ab24cac723e2b7b",
+   "tamanho": 878424,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/e5eaa73e82eaea8002e49842583692339497beeadb00026c2ab24cac723e2b7b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/itens/Itens.glb",
+   "sha256": "eac465fd5409e084e62792f9c4a34bbde48449153c49b4bf01942cc3d4b674d0",
+   "tamanho": 266196,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.1/eac465fd5409e084e62792f9c4a34bbde48449153c49b4bf01942cc3d4b674d0.gz",
    "gz": true
   },
   {
@@ -910,10 +1162,80 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/N02_Crejoa.fbx",
+   "sha256": "4429c61e45411fab62d7d17b8dc6fe1fe913d28cebd67b76dda607e9d6b02029",
+   "tamanho": 578684,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/4429c61e45411fab62d7d17b8dc6fe1fe913d28cebd67b76dda607e9d6b02029.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N03_Surucua_de_coleira.fbx",
+   "sha256": "eb017793069cdf47e1a63e79c471d14f14d1136b261c900c2771c42e6a3d92fc",
+   "tamanho": 583868,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/eb017793069cdf47e1a63e79c471d14f14d1136b261c900c2771c42e6a3d92fc.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N04_Surucua_de_peito_amarelo.fbx",
+   "sha256": "b16b3e4db38acf8f44c1c07aac3042aa705b69a985cd31a633dfcdd409008c5a",
+   "tamanho": 584076,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b16b3e4db38acf8f44c1c07aac3042aa705b69a985cd31a633dfcdd409008c5a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N05_Saira_lagarta.fbx",
+   "sha256": "d3f3b4c1085a4db4ff3ea67c61bd8ec57895d6c9afe9f65faeb73b59a3b9c2e8",
+   "tamanho": 588588,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d3f3b4c1085a4db4ff3ea67c61bd8ec57895d6c9afe9f65faeb73b59a3b9c2e8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N06_Tie_sangue.fbx",
+   "sha256": "403b4d67e5360f1263f2b97e2830f0eb1cfcda2af918c846a1664ff7414386ea",
+   "tamanho": 576796,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/403b4d67e5360f1263f2b97e2830f0eb1cfcda2af918c846a1664ff7414386ea.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/N07_Jandaia_amarela.fbx",
    "sha256": "3c324dd52454b17910e09f05028d44191a64c96942d6f8e4f12d1d75bab69a47",
    "tamanho": 588716,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/3c324dd52454b17910e09f05028d44191a64c96942d6f8e4f12d1d75bab69a47.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N08_Beija_flor_de_gravata_vermelha.fbx",
+   "sha256": "7e7c173c9c7f6f9df21840a630f66a4c3a20cd33d8e80d38a8349fc35d200b1c",
+   "tamanho": 579436,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/7e7c173c9c7f6f9df21840a630f66a4c3a20cd33d8e80d38a8349fc35d200b1c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N09_Tangarazinho.fbx",
+   "sha256": "78749868d7cf376020861876f213068976dc19cd93513414d24257005d6d6d68",
+   "tamanho": 579036,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/78749868d7cf376020861876f213068976dc19cd93513414d24257005d6d6d68.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N10_Soldadinho_do_Araripe.fbx",
+   "sha256": "25032bd319346d52262cfdde32d0c15f7882aa6917bc166dd01975b7ac13e447",
+   "tamanho": 581868,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/25032bd319346d52262cfdde32d0c15f7882aa6917bc166dd01975b7ac13e447.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N11_Tangara_Rajado.fbx",
+   "sha256": "778b306ac142808b0074533202a8a296f420e957f21af82181ed860ccce67c7e",
+   "tamanho": 580876,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/778b306ac142808b0074533202a8a296f420e957f21af82181ed860ccce67c7e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N12_Ararinha_azul.fbx",
+   "sha256": "54e6915bd078a85067e43d9a37b0d142424cce8b521310e9bfa342a9e690775f",
+   "tamanho": 588796,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/54e6915bd078a85067e43d9a37b0d142424cce8b521310e9bfa342a9e690775f.gz",
    "gz": true
   },
   {
@@ -924,10 +1246,59 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/N15_Galo_da_serra_do_Para.fbx",
+   "sha256": "975b41f2a3aec286275cdeb2fb84a80f95de761b7e1c1a857f3274dd8fbdfe06",
+   "tamanho": 581260,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/975b41f2a3aec286275cdeb2fb84a80f95de761b7e1c1a857f3274dd8fbdfe06.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N16_Sai_azul.fbx",
+   "sha256": "214aece87456967a457aeb8467d88132517e1c93ff7c2f132aed2789701c34a8",
+   "tamanho": 582540,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/214aece87456967a457aeb8467d88132517e1c93ff7c2f132aed2789701c34a8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N17_Juruva.fbx",
+   "sha256": "c147b486a58f5a387fb00cf5731a4949c84a8bd9499f8ec235b99f5da4b6a04e",
+   "tamanho": 584316,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c147b486a58f5a387fb00cf5731a4949c84a8bd9499f8ec235b99f5da4b6a04e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N18_Cardeal_de_topete_vermelho.fbx",
+   "sha256": "4f392d56768dca8cb329da1b5badf12d374694f354a05a64b1daf4fb2a260cd5",
+   "tamanho": 582220,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/4f392d56768dca8cb329da1b5badf12d374694f354a05a64b1daf4fb2a260cd5.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/N19_Pica_pau_de_cabeca_amarela.fbx",
    "sha256": "38f9295010faf1312cb4c6d5d7cdde787695b82648e406946220a3f804330d67",
    "tamanho": 586540,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/38f9295010faf1312cb4c6d5d7cdde787695b82648e406946220a3f804330d67.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N20_Saira_militar.fbx",
+   "sha256": "001da48cf69b4058ace31e47ec3bef1ac2088748d03e254c4c8d6c026ffea9ee",
+   "tamanho": 582236,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/001da48cf69b4058ace31e47ec3bef1ac2088748d03e254c4c8d6c026ffea9ee.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N23_Sai_andorinha.fbx",
+   "sha256": "9e4cd8c71418f5368b5c8d310a2faf4526ebe9112363721b736c68eadd89b888",
+   "tamanho": 584364,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/9e4cd8c71418f5368b5c8d310a2faf4526ebe9112363721b736c68eadd89b888.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N24_Joao_pinto.fbx",
+   "sha256": "c626bd319fa26b52504b0f7c308080a6eaee0f44fddf378da26233a9c37ddde1",
+   "tamanho": 582076,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c626bd319fa26b52504b0f7c308080a6eaee0f44fddf378da26233a9c37ddde1.gz",
    "gz": true
   },
   {
@@ -945,10 +1316,45 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/N27_Gralha_picaca.fbx",
+   "sha256": "b487c30836f7194c706906d7ba0bbeab11585153ca4da7f5d86811b337136af1",
+   "tamanho": 581868,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b487c30836f7194c706906d7ba0bbeab11585153ca4da7f5d86811b337136af1.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N28_Udu_de_coroa_azul.fbx",
+   "sha256": "c4d29dd925983825bdaf6e82f688309c2f2b3e20e55779be7f31bb2b696243d0",
+   "tamanho": 586636,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c4d29dd925983825bdaf6e82f688309c2f2b3e20e55779be7f31bb2b696243d0.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/N29_Garca_real.fbx",
    "sha256": "9d99256aecddaadf61224b9ac15435ce8f52fc038118e27fb16be840c8253e09",
    "tamanho": 584092,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/9d99256aecddaadf61224b9ac15435ce8f52fc038118e27fb16be840c8253e09.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N30_Japiim.fbx",
+   "sha256": "95e37244e82ac1751cdb5fb54f10f14f58fb73a16c214178346d27ce8e5a6727",
+   "tamanho": 576748,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/95e37244e82ac1751cdb5fb54f10f14f58fb73a16c214178346d27ce8e5a6727.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N31_Azulao_da_amazonia.fbx",
+   "sha256": "063e067daf45a834093312260e9c061e5b3be55e342ea76c5122451dad20c2ce",
+   "tamanho": 579004,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/063e067daf45a834093312260e9c061e5b3be55e342ea76c5122451dad20c2ce.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N32_Sanhacu_da_amazonia.fbx",
+   "sha256": "b259b62b9536d15219909144158c9dcc001742057baea44fab450b056baa269e",
+   "tamanho": 578508,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b259b62b9536d15219909144158c9dcc001742057baea44fab450b056baa269e.gz",
    "gz": true
   },
   {
@@ -959,10 +1365,59 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/N34_Sete_cores_da_amazonia.fbx",
+   "sha256": "c1222b163a38a10b993aef8c05a8da1110c7c03dfc8b9f733f5829d7a2093130",
+   "tamanho": 584444,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c1222b163a38a10b993aef8c05a8da1110c7c03dfc8b9f733f5829d7a2093130.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N35_Periquito_rei.fbx",
+   "sha256": "b45988dc434cad0e0a26dbd953152263b2b53c1310d6c657e341a51821eeb65c",
+   "tamanho": 588652,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b45988dc434cad0e0a26dbd953152263b2b53c1310d6c657e341a51821eeb65c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N36_Uirapuru_vermelho.fbx",
+   "sha256": "1df96be49f501e118e9006da40a42a211de95b8afa02ef41039a00078d66eeb3",
+   "tamanho": 579116,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/1df96be49f501e118e9006da40a42a211de95b8afa02ef41039a00078d66eeb3.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N37_Garca_da_mata.fbx",
+   "sha256": "3b5326120d182de36fad53a93a3bda374fc2a39ac03d10df330dbebaaea490af",
+   "tamanho": 584412,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3b5326120d182de36fad53a93a3bda374fc2a39ac03d10df330dbebaaea490af.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N38_Cardeal_da_amazonia.fbx",
+   "sha256": "cdec89ede05e821992279b863baca887fa7c522d1aee1cbd5464aa3644d3eeb7",
+   "tamanho": 579180,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/cdec89ede05e821992279b863baca887fa7c522d1aee1cbd5464aa3644d3eeb7.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/N39_Guara_vermelho.fbx",
    "sha256": "0f214cd1c29314763182d9e96e99bf0d9dfcc588576c90853cc9534a8901c7ee",
    "tamanho": 580924,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/0f214cd1c29314763182d9e96e99bf0d9dfcc588576c90853cc9534a8901c7ee.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N40_Araponga_da_amazonia.fbx",
+   "sha256": "7292d63a08a90b33e30dc0623f9a51e32495feb57ff57480c2c3ef933f2fa7b3",
+   "tamanho": 578540,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/7292d63a08a90b33e30dc0623f9a51e32495feb57ff57480c2c3ef933f2fa7b3.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N41_Garca_moura.fbx",
+   "sha256": "208f4d25ba9c801ca8c786d15510abecd95075071276a466617cb6788655d11b",
+   "tamanho": 584332,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/208f4d25ba9c801ca8c786d15510abecd95075071276a466617cb6788655d11b.gz",
    "gz": true
   },
   {
@@ -980,10 +1435,108 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/N45_Mexeriqueira.fbx",
+   "sha256": "47006363ba33c1ec6b76b6c2071b93c9cc98d2210262315c8816d2bf7ebe96c8",
+   "tamanho": 584236,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/47006363ba33c1ec6b76b6c2071b93c9cc98d2210262315c8816d2bf7ebe96c8.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/N46_Arara_vermelha_grande.fbx",
    "sha256": "7bdd4c48526d60b447180b3eb1097f61fc8aa15893ad5015d39819a1e10d2432",
    "tamanho": 589084,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/7bdd4c48526d60b447180b3eb1097f61fc8aa15893ad5015d39819a1e10d2432.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N47_Mutum_de_penacho.fbx",
+   "sha256": "ae79a9928f52f7f94d12c7a846ec7e6fd48587a0408ef9fc8666be34780fb1b6",
+   "tamanho": 583852,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/ae79a9928f52f7f94d12c7a846ec7e6fd48587a0408ef9fc8666be34780fb1b6.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N48_Papa_piri.fbx",
+   "sha256": "3d6bc0cf296810ed38169fd0801bc86b72f3f600dcb613602db4655d699673dc",
+   "tamanho": 585852,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3d6bc0cf296810ed38169fd0801bc86b72f3f600dcb613602db4655d699673dc.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N49_Saira_sete_cores.fbx",
+   "sha256": "e57140f751376e871d20d6bd390807018220e7d96e4ff97c3965a28868815fb8",
+   "tamanho": 584716,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/e57140f751376e871d20d6bd390807018220e7d96e4ff97c3965a28868815fb8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N50_Beija_flor_de_orelha_violeta.fbx",
+   "sha256": "f1ba04176211e64b3f290ead253f8db652f74402f58117051250b36574e96852",
+   "tamanho": 581884,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/f1ba04176211e64b3f290ead253f8db652f74402f58117051250b36574e96852.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N51_Rosela.fbx",
+   "sha256": "9c1645cdbe5ff56dd07c2143b738cfdeab68fccc7ae24d369f0d413637e7cdbd",
+   "tamanho": 596732,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/9c1645cdbe5ff56dd07c2143b738cfdeab68fccc7ae24d369f0d413637e7cdbd.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N52_Calau_de_malabar.fbx",
+   "sha256": "201ebfa104d8dd10bb388070d497b02b17a1b2609c00bc9df28e4b3109b01f30",
+   "tamanho": 580684,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/201ebfa104d8dd10bb388070d497b02b17a1b2609c00bc9df28e4b3109b01f30.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N53_Loris_arco_iris.fbx",
+   "sha256": "fda01fab0d9a0986af73413e324b9e284ea84de5cb67c40350ff430c3df459c6",
+   "tamanho": 591260,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/fda01fab0d9a0986af73413e324b9e284ea84de5cb67c40350ff430c3df459c6.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N54_Grande_ave_do_paraiso.fbx",
+   "sha256": "d05880c1afa4e9a420ece27db0e03cb057a380ea256d2ac321a2b46218720b27",
+   "tamanho": 583708,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d05880c1afa4e9a420ece27db0e03cb057a380ea256d2ac321a2b46218720b27.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N55_Cacatua_inca.fbx",
+   "sha256": "71df6d568aea563196ee38b9ed8953e0cccb443ab6ce2d0770f38fef5dcd5f7a",
+   "tamanho": 595804,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/71df6d568aea563196ee38b9ed8953e0cccb443ab6ce2d0770f38fef5dcd5f7a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N56_Fradinho.fbx",
+   "sha256": "f99c0c9edb01d27d1a4941522903ce1c4713a77bebc2722d5e672876cb6db7ea",
+   "tamanho": 581692,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/f99c0c9edb01d27d1a4941522903ce1c4713a77bebc2722d5e672876cb6db7ea.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N57_Diamante_de_gould.fbx",
+   "sha256": "6ee438f0798e994cb5372fee283d372222b1e9f44d8613a19f7b2db73d2fc3e0",
+   "tamanho": 580380,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/6ee438f0798e994cb5372fee283d372222b1e9f44d8613a19f7b2db73d2fc3e0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N58_Rolieiro_de_peito_lilas.fbx",
+   "sha256": "1526e446a41c812916b34bc2232085ccbe999b0cecc4e17dda75d58c63d81be8",
+   "tamanho": 582124,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/1526e446a41c812916b34bc2232085ccbe999b0cecc4e17dda75d58c63d81be8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N59_Faisao_dourado.fbx",
+   "sha256": "6cbe764f02b3d6d754eb0f1f82aa808d58dc530b6d16d9b75de75a283eafee0a",
+   "tamanho": 586540,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/6cbe764f02b3d6d754eb0f1f82aa808d58dc530b6d16d9b75de75a283eafee0a.gz",
    "gz": true
   },
   {
@@ -1001,10 +1554,108 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/N62_Agapornis.fbx",
+   "sha256": "ee0e9d4bf354e5eb778853aa0617253b4ff6798ac5759de9c6891183fa839299",
+   "tamanho": 592316,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/ee0e9d4bf354e5eb778853aa0617253b4ff6798ac5759de9c6891183fa839299.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/N63_Cucaburra.fbx",
    "sha256": "c40aceb6849edf06286bf82eb6c568f948d770151c0ff61f85eb21789d26bfcb",
    "tamanho": 582028,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/c40aceb6849edf06286bf82eb6c568f948d770151c0ff61f85eb21789d26bfcb.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N64_Cagu.fbx",
+   "sha256": "a2636e0974d9ba36be8108fa97f84d3f26463a9936b161d325715daca804ba1b",
+   "tamanho": 580204,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/a2636e0974d9ba36be8108fa97f84d3f26463a9936b161d325715daca804ba1b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N65_Calau_de_capacete.fbx",
+   "sha256": "ae3b236822536da99172cbcb42a805865a4921e135f8ad0d5f00a1fc36a6be9b",
+   "tamanho": 583372,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/ae3b236822536da99172cbcb42a805865a4921e135f8ad0d5f00a1fc36a6be9b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N66_Faisao_de_temminck.fbx",
+   "sha256": "b091c7ffd81bbf10266f763f24a3ce52a55f7d497025e99c7d2b538de112bd4a",
+   "tamanho": 593740,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b091c7ffd81bbf10266f763f24a3ce52a55f7d497025e99c7d2b538de112bd4a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N67_Papagaio_ecletus.fbx",
+   "sha256": "b99d77a507275dcdb65f0e7ff1be8143562d831a4e08b9fdac1943f44864c28b",
+   "tamanho": 590108,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b99d77a507275dcdb65f0e7ff1be8143562d831a4e08b9fdac1943f44864c28b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N68_Cacatua_de_crista_amarela.fbx",
+   "sha256": "8d3049618b5515fec0e4c2eee75cdbb49b102b0f7e643eddc87a7232c190d033",
+   "tamanho": 592748,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/8d3049618b5515fec0e4c2eee75cdbb49b102b0f7e643eddc87a7232c190d033.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N69_Ring_neck.fbx",
+   "sha256": "df702758acdd7d16d4ed98f25af35696769d64226c5bdeadfdddd693b7bfa69d",
+   "tamanho": 589948,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/df702758acdd7d16d4ed98f25af35696769d64226c5bdeadfdddd693b7bfa69d.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N70_Periquito_rei_australiano.fbx",
+   "sha256": "931b252dadadf4755d2ca1023576fb19eac4f560ae9a5fe959fe0187c7780010",
+   "tamanho": 590620,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/931b252dadadf4755d2ca1023576fb19eac4f560ae9a5fe959fe0187c7780010.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N71_Papagaio_de_asa_vermelha.fbx",
+   "sha256": "a2e4b48ca1d7b2ea342339bedf76c35fe355d6535d1d5cea269290f4475ce78e",
+   "tamanho": 589100,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/a2e4b48ca1d7b2ea342339bedf76c35fe355d6535d1d5cea269290f4475ce78e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N72_Periquito_barraband.fbx",
+   "sha256": "d16af5ba5ac9f4b20eb4e4948eff5ddd9de941a96c877da9dd0acc73e925c3ed",
+   "tamanho": 593468,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d16af5ba5ac9f4b20eb4e4948eff5ddd9de941a96c877da9dd0acc73e925c3ed.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N73_Port_Lincoln.fbx",
+   "sha256": "3dd20480c36ef0f7b15eafbef7915019492fa20bc2ccfc2808c7ec5675b02e5a",
+   "tamanho": 591212,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3dd20480c36ef0f7b15eafbef7915019492fa20bc2ccfc2808c7ec5675b02e5a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N74_Grande_Alexandre.fbx",
+   "sha256": "816959c2a03e33aa6c2bbafae34fcb7e764703373689d2b73b422474234c11a1",
+   "tamanho": 591612,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/816959c2a03e33aa6c2bbafae34fcb7e764703373689d2b73b422474234c11a1.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N75_Periquito_de_bigode.fbx",
+   "sha256": "5800eb6e789658869aa688890b2382ae8a27eaf865762a053302ce4710fc8eb7",
+   "tamanho": 593740,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/5800eb6e789658869aa688890b2382ae8a27eaf865762a053302ce4710fc8eb7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/N76_Periquito_cabeca_de_ameixa.fbx",
+   "sha256": "154af63e185dc8c94a7068816239a849940a26c6291f0988abbec27e221ca94d",
+   "tamanho": 591340,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/154af63e185dc8c94a7068816239a849940a26c6291f0988abbec27e221ca94d.gz",
    "gz": true
   },
   {
@@ -1015,10 +1666,80 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/T_N02_Crejoa_Palette.png",
+   "sha256": "7646968ff9c7ffcea9380ce144a0df51dbda2debd332c953e2e9cf98d5e32aff",
+   "tamanho": 877,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/7646968ff9c7ffcea9380ce144a0df51dbda2debd332c953e2e9cf98d5e32aff.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N03_Surucua_de_coleira_Palette.png",
+   "sha256": "5583e96d2d6c290079c3075224fc11f78141a6d6fca4f0e811fc189f6c099131",
+   "tamanho": 880,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/5583e96d2d6c290079c3075224fc11f78141a6d6fca4f0e811fc189f6c099131.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N04_Surucua_de_peito_amarelo_Palette.png",
+   "sha256": "3c4dc96b84b99128e98f65307841489dba5168da8f34caa974d21f50de875682",
+   "tamanho": 874,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3c4dc96b84b99128e98f65307841489dba5168da8f34caa974d21f50de875682.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N05_Saira_lagarta_Palette.png",
+   "sha256": "5799b1a7aa3a97ff3a38099ae569e75eb4440968931e732ac821cf05f82a1ddd",
+   "tamanho": 880,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/5799b1a7aa3a97ff3a38099ae569e75eb4440968931e732ac821cf05f82a1ddd.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N06_Tie_sangue_Palette.png",
+   "sha256": "1371a35dfc7450f478d7d9823ec028cc95eef1ab8aa11459df661fde093938a0",
+   "tamanho": 875,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/1371a35dfc7450f478d7d9823ec028cc95eef1ab8aa11459df661fde093938a0.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/T_N07_Jandaia_amarela_Palette.png",
    "sha256": "c709342871f069d95afe6fbbde87d4b4bd2409a2c01db895042d795b94ca4d21",
    "tamanho": 869,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/c709342871f069d95afe6fbbde87d4b4bd2409a2c01db895042d795b94ca4d21.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N08_Beija_flor_de_gravata_vermelha_Palette.png",
+   "sha256": "5b837f3e5c436937bfe1d25cf35d553326bfe2efee7f7793be466257f78fc4bc",
+   "tamanho": 876,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/5b837f3e5c436937bfe1d25cf35d553326bfe2efee7f7793be466257f78fc4bc.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N09_Tangarazinho_Palette.png",
+   "sha256": "fd97f4daeaccdb349f25233bc087a2d3883a272ee0bb40cf52ed31ec4f7657c1",
+   "tamanho": 893,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/fd97f4daeaccdb349f25233bc087a2d3883a272ee0bb40cf52ed31ec4f7657c1.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N10_Soldadinho_do_Araripe_Palette.png",
+   "sha256": "2d5f1573059b02c6a9d7f9b80d2b7bc1bbed631d5f1c8108975afc9a8382619a",
+   "tamanho": 853,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/2d5f1573059b02c6a9d7f9b80d2b7bc1bbed631d5f1c8108975afc9a8382619a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N11_Tangara_Rajado_Palette.png",
+   "sha256": "90387f05b80830a55ec232615c1512bc79f973dff5efa9b0aec5cb7e5cb01463",
+   "tamanho": 888,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/90387f05b80830a55ec232615c1512bc79f973dff5efa9b0aec5cb7e5cb01463.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N12_Ararinha_azul_Palette.png",
+   "sha256": "2d5f0f8e829bea2bd57181205f0f30077e98e82828b2ca59b27962b0bed4991f",
+   "tamanho": 870,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/2d5f0f8e829bea2bd57181205f0f30077e98e82828b2ca59b27962b0bed4991f.gz",
    "gz": true
   },
   {
@@ -1029,10 +1750,59 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/T_N15_Galo_da_serra_do_Para_Palette.png",
+   "sha256": "af7ec379399d3a32bd474f5379cc5d194aa0f2d4ed17e45047b9255af7961544",
+   "tamanho": 852,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/af7ec379399d3a32bd474f5379cc5d194aa0f2d4ed17e45047b9255af7961544.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N16_Sai_azul_Palette.png",
+   "sha256": "f38969947ef41d0a0b9724ee76ca7afc90679b84eb2908d2941fbbcbcfce9600",
+   "tamanho": 872,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/f38969947ef41d0a0b9724ee76ca7afc90679b84eb2908d2941fbbcbcfce9600.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N17_Juruva_Palette.png",
+   "sha256": "03f3923c6814d8668fd77e4206494deb2f61aa86d7242bfe4da371d95f989d97",
+   "tamanho": 874,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/03f3923c6814d8668fd77e4206494deb2f61aa86d7242bfe4da371d95f989d97.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N18_Cardeal_de_topete_vermelho_Palette.png",
+   "sha256": "4a9b44f3b6d2bd0f5744a0c74836b53d480d7543a2bc9e415281457509cf5fa1",
+   "tamanho": 864,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/4a9b44f3b6d2bd0f5744a0c74836b53d480d7543a2bc9e415281457509cf5fa1.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/T_N19_Pica_pau_de_cabeca_amarela_Palette.png",
    "sha256": "56f18c567ddc15b74483037717deb6417a7abbf98ed2bd570b3ff4a21bc8718f",
    "tamanho": 884,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/56f18c567ddc15b74483037717deb6417a7abbf98ed2bd570b3ff4a21bc8718f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N20_Saira_militar_Palette.png",
+   "sha256": "fc9c97676adea70df9d05d94188f6f6de24f919be04d2f15dabaf473e0f72a3c",
+   "tamanho": 861,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/fc9c97676adea70df9d05d94188f6f6de24f919be04d2f15dabaf473e0f72a3c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N23_Sai_andorinha_Palette.png",
+   "sha256": "1229d9b4ea265dcdfbabdd70ee1a3fbd42103add133c2f7070c171ac00eff5e6",
+   "tamanho": 873,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/1229d9b4ea265dcdfbabdd70ee1a3fbd42103add133c2f7070c171ac00eff5e6.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N24_Joao_pinto_Palette.png",
+   "sha256": "4557b3e4b99c492104c03378ca0cc466454916d46e94275b7c68680cf3bcf773",
+   "tamanho": 868,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/4557b3e4b99c492104c03378ca0cc466454916d46e94275b7c68680cf3bcf773.gz",
    "gz": true
   },
   {
@@ -1050,10 +1820,45 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/T_N27_Gralha_picaca_Palette.png",
+   "sha256": "d8cfe9c1b97b23c4499c1059ee28757ce376f1a3d046fb35c9e3cd18fc7a3d72",
+   "tamanho": 863,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d8cfe9c1b97b23c4499c1059ee28757ce376f1a3d046fb35c9e3cd18fc7a3d72.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N28_Udu_de_coroa_azul_Palette.png",
+   "sha256": "cea88c0dcd0948411e9f9bcd7452ab42136236cc7a0e348995ad8f3286b1e1d7",
+   "tamanho": 878,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/cea88c0dcd0948411e9f9bcd7452ab42136236cc7a0e348995ad8f3286b1e1d7.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/T_N29_Garca_real_Palette.png",
    "sha256": "df2b592c7e2e55ec7d99ae04e626bea809f595c1f604ea8314199a3239481ace",
    "tamanho": 862,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/df2b592c7e2e55ec7d99ae04e626bea809f595c1f604ea8314199a3239481ace.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N30_Japiim_Palette.png",
+   "sha256": "dc01b38efc40011f126442182ec4323bf59f48dc54b922a767df1f800c45bec2",
+   "tamanho": 851,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/dc01b38efc40011f126442182ec4323bf59f48dc54b922a767df1f800c45bec2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N31_Azulao_da_amazonia_Palette.png",
+   "sha256": "cbe17e071688966f31b8537586a8635af9ca47ac36bc10a4ae0d9f0a474447ea",
+   "tamanho": 871,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/cbe17e071688966f31b8537586a8635af9ca47ac36bc10a4ae0d9f0a474447ea.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N32_Sanhacu_da_amazonia_Palette.png",
+   "sha256": "29ab957a869e22c46b4fc9bedaabe90ad2e2c526c24a47c7b10aef5d46686b39",
+   "tamanho": 859,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/29ab957a869e22c46b4fc9bedaabe90ad2e2c526c24a47c7b10aef5d46686b39.gz",
    "gz": true
   },
   {
@@ -1064,10 +1869,59 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/T_N34_Sete_cores_da_amazonia_Palette.png",
+   "sha256": "ac6de883b4b3a1a327368b985f0032af51d85b7b17e601a312c2e378d284e441",
+   "tamanho": 878,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/ac6de883b4b3a1a327368b985f0032af51d85b7b17e601a312c2e378d284e441.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N35_Periquito_rei_Palette.png",
+   "sha256": "d4cd9def82fe9e259dd6fa8d8625d2042419754f6f3eaa89bce4121206004226",
+   "tamanho": 873,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d4cd9def82fe9e259dd6fa8d8625d2042419754f6f3eaa89bce4121206004226.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N36_Uirapuru_vermelho_Palette.png",
+   "sha256": "e6c7feb75d230db1bde84a9a37093c8752d4a1c68c36a323e6efb68794613ac9",
+   "tamanho": 882,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/e6c7feb75d230db1bde84a9a37093c8752d4a1c68c36a323e6efb68794613ac9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N37_Garca_da_mata_Palette.png",
+   "sha256": "7885d666df672927b0f01735a8314fd73ee9c21c22bff6a7d2f4d0e9dde982ad",
+   "tamanho": 879,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/7885d666df672927b0f01735a8314fd73ee9c21c22bff6a7d2f4d0e9dde982ad.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N38_Cardeal_da_amazonia_Palette.png",
+   "sha256": "956a909cb1a5214aca30f79a1c20fd87b2276829fb6fbdc7cbca0729a7e59225",
+   "tamanho": 898,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/956a909cb1a5214aca30f79a1c20fd87b2276829fb6fbdc7cbca0729a7e59225.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/T_N39_Guara_vermelho_Palette.png",
    "sha256": "ba7395973fdea0fcb151466038a20d8c462c4494b9496a819edcc9cd4db26342",
    "tamanho": 851,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/ba7395973fdea0fcb151466038a20d8c462c4494b9496a819edcc9cd4db26342.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N40_Araponga_da_amazonia_Palette.png",
+   "sha256": "6912651e15fbeb7b2887d7b54af13fd1eccf63589f5e2c158ed1c54d4006b6e8",
+   "tamanho": 840,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/6912651e15fbeb7b2887d7b54af13fd1eccf63589f5e2c158ed1c54d4006b6e8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N41_Garca_moura_Palette.png",
+   "sha256": "c9d68dd31fa88fb9745d6760af57c4125e198b9c3af2da05e3e59f6ea0ce3059",
+   "tamanho": 872,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c9d68dd31fa88fb9745d6760af57c4125e198b9c3af2da05e3e59f6ea0ce3059.gz",
    "gz": true
   },
   {
@@ -1085,10 +1939,108 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/T_N45_Mexeriqueira_Palette.png",
+   "sha256": "107eb09b0f8ba37c64578733e2168fa6c81e1cc13a894f8875f2db6cb16df913",
+   "tamanho": 873,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/107eb09b0f8ba37c64578733e2168fa6c81e1cc13a894f8875f2db6cb16df913.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/T_N46_Arara_vermelha_grande_Palette.png",
    "sha256": "3e162be5506ead96568d82b6294bd52c876862e972beb603193b382df58efa8b",
    "tamanho": 879,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/3e162be5506ead96568d82b6294bd52c876862e972beb603193b382df58efa8b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N47_Mutum_de_penacho_Palette.png",
+   "sha256": "101dab119c2a985666dd2f0a67aa5f3de0a1d251d62f5885aeb789208a16317e",
+   "tamanho": 862,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/101dab119c2a985666dd2f0a67aa5f3de0a1d251d62f5885aeb789208a16317e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N48_Papa_piri_Palette.png",
+   "sha256": "aacb90390cc1c3f56b277019ab4c3825907fd22d1288a6420ec1df8008cd750b",
+   "tamanho": 880,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/aacb90390cc1c3f56b277019ab4c3825907fd22d1288a6420ec1df8008cd750b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N49_Saira_sete_cores_Palette.png",
+   "sha256": "f8d398813235134c4bc17170035fdcead8efcabbcd888b20d3592baacdf422a2",
+   "tamanho": 874,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/f8d398813235134c4bc17170035fdcead8efcabbcd888b20d3592baacdf422a2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N50_Beija_flor_de_orelha_violeta_Palette.png",
+   "sha256": "9c6728070b90707d5754e9ec6e99a67b3fdfdb088b8b399cbb2e318bec4393bb",
+   "tamanho": 876,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/9c6728070b90707d5754e9ec6e99a67b3fdfdb088b8b399cbb2e318bec4393bb.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N51_Rosela_Palette.png",
+   "sha256": "c83f6f79205d2134b3068db64707ac82da5e741cb9bc68696c0546894f1c0b01",
+   "tamanho": 872,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c83f6f79205d2134b3068db64707ac82da5e741cb9bc68696c0546894f1c0b01.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N52_Calau_de_malabar_Palette.png",
+   "sha256": "571d9913ae2975089c8fdcadcb914afece94d8130513e2b046530ec30575485c",
+   "tamanho": 863,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/571d9913ae2975089c8fdcadcb914afece94d8130513e2b046530ec30575485c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N53_Loris_arco_iris_Palette.png",
+   "sha256": "13d25ea179785382a6140afe5d7f3df9e9d62c4f0366fc4c6def0e6e5303bf2b",
+   "tamanho": 870,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/13d25ea179785382a6140afe5d7f3df9e9d62c4f0366fc4c6def0e6e5303bf2b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N54_Grande_ave_do_paraiso_Palette.png",
+   "sha256": "54cc1674dac0c6b7809009d56ec9056e32ffb12cad3e3ff1a72a6c9149e14566",
+   "tamanho": 874,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/54cc1674dac0c6b7809009d56ec9056e32ffb12cad3e3ff1a72a6c9149e14566.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N55_Cacatua_inca_Palette.png",
+   "sha256": "86ab933f099f27af99cbb328898e81c971ba97138a5b36696cf442016baf868c",
+   "tamanho": 871,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/86ab933f099f27af99cbb328898e81c971ba97138a5b36696cf442016baf868c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N56_Fradinho_Palette.png",
+   "sha256": "4d63b48c273fc1371a74f98824849ddda258a27c99d3db1fc4512f6e8534aed9",
+   "tamanho": 877,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/4d63b48c273fc1371a74f98824849ddda258a27c99d3db1fc4512f6e8534aed9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N57_Diamante_de_gould_Palette.png",
+   "sha256": "d5d4504c2935e4bbcb27212e4e1826d70c0735aa5b4e7327762ce9cad317f54c",
+   "tamanho": 900,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d5d4504c2935e4bbcb27212e4e1826d70c0735aa5b4e7327762ce9cad317f54c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N58_Rolieiro_de_peito_lilas_Palette.png",
+   "sha256": "aa2bfaf4997d701747f52670eaee0c2033454007ce16edaa5f2828b5bb680ef7",
+   "tamanho": 877,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/aa2bfaf4997d701747f52670eaee0c2033454007ce16edaa5f2828b5bb680ef7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N59_Faisao_dourado_Palette.png",
+   "sha256": "f19b273fd40254a2b4e542b6a9ef7c560f167adadb8bf6d74a558eb2390a1721",
+   "tamanho": 880,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/f19b273fd40254a2b4e542b6a9ef7c560f167adadb8bf6d74a558eb2390a1721.gz",
    "gz": true
   },
   {
@@ -1106,10 +2058,199 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/models/npcs/T_N62_Agapornis_Palette.png",
+   "sha256": "14291660c2e1895fe0f067ca5a278e66352a789c3f5ec003fd563857bde9f3dc",
+   "tamanho": 883,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/14291660c2e1895fe0f067ca5a278e66352a789c3f5ec003fd563857bde9f3dc.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/models/npcs/T_N63_Cucaburra_Palette.png",
    "sha256": "b5c373c65046b0f92bce2701d8e7c913e7855eb2647f68bae3a2f749649f52db",
    "tamanho": 872,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/b5c373c65046b0f92bce2701d8e7c913e7855eb2647f68bae3a2f749649f52db.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N64_Cagu_Palette.png",
+   "sha256": "98eed289d1bf73bee95cdd9fd5b74748f8684bf83991238ce1207e77ddba746c",
+   "tamanho": 871,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/98eed289d1bf73bee95cdd9fd5b74748f8684bf83991238ce1207e77ddba746c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N65_Calau_de_capacete_Palette.png",
+   "sha256": "d34cce61b80343ac9b3722b2dde355508c4402b2a3120493e373b205d26da94a",
+   "tamanho": 885,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/d34cce61b80343ac9b3722b2dde355508c4402b2a3120493e373b205d26da94a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N66_Faisao_de_temminck_Palette.png",
+   "sha256": "6ee009181263a3ec0858118337b872617e44209b00855a3ff0f66cb30ec6da77",
+   "tamanho": 891,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/6ee009181263a3ec0858118337b872617e44209b00855a3ff0f66cb30ec6da77.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N67_Papagaio_ecletus_Palette.png",
+   "sha256": "77209142bfd5225b767649fecebd7d06e96c2134a75eaed2d858cd8740b14e1b",
+   "tamanho": 857,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/77209142bfd5225b767649fecebd7d06e96c2134a75eaed2d858cd8740b14e1b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N68_Cacatua_de_crista_amarela_Palette.png",
+   "sha256": "3abf592b88482ac7406fe24906f4ec2c153a31a16f427035e54b2d25aea148bf",
+   "tamanho": 866,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3abf592b88482ac7406fe24906f4ec2c153a31a16f427035e54b2d25aea148bf.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N69_Ring_neck_Palette.png",
+   "sha256": "4f9fca88f48e472cd3be9d3aee413a125a7e9ea02518cbefd4996722c199a7ac",
+   "tamanho": 870,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/4f9fca88f48e472cd3be9d3aee413a125a7e9ea02518cbefd4996722c199a7ac.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N70_Periquito_rei_australiano_Palette.png",
+   "sha256": "c2435e22c83fef8e0c98b42d280ff008398968f743f43062c56cae6d625b095e",
+   "tamanho": 861,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/c2435e22c83fef8e0c98b42d280ff008398968f743f43062c56cae6d625b095e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N71_Papagaio_de_asa_vermelha_Palette.png",
+   "sha256": "291418e864bfd58fd2e33917cdddb7570e24420e0ba022d1abd64529d75c1a4c",
+   "tamanho": 892,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/291418e864bfd58fd2e33917cdddb7570e24420e0ba022d1abd64529d75c1a4c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N72_Periquito_barraband_Palette.png",
+   "sha256": "3f8df7fca8675b0b7a5af386102e9ec7d57b8860a23cca9ac949dfe31fd70934",
+   "tamanho": 870,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3f8df7fca8675b0b7a5af386102e9ec7d57b8860a23cca9ac949dfe31fd70934.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N73_Port_Lincoln_Palette.png",
+   "sha256": "8b3b9f8351baebbf88914a9a9afde35463874508a8afeb732d627ce1b5e61464",
+   "tamanho": 874,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/8b3b9f8351baebbf88914a9a9afde35463874508a8afeb732d627ce1b5e61464.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N74_Grande_Alexandre_Palette.png",
+   "sha256": "cbe5f5fe7ba1aa3805e9b28a44a68cd6da544e341fe7d692825b2b2a504489fa",
+   "tamanho": 866,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/cbe5f5fe7ba1aa3805e9b28a44a68cd6da544e341fe7d692825b2b2a504489fa.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N75_Periquito_de_bigode_Palette.png",
+   "sha256": "80ec47dbd06519618b5013c961cda88345413b6f0e2769ca07b076556aa18143",
+   "tamanho": 880,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/80ec47dbd06519618b5013c961cda88345413b6f0e2769ca07b076556aa18143.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/npcs/T_N76_Periquito_cabeca_de_ameixa_Palette.png",
+   "sha256": "e21cfeb0b2e2cd365bf8b44662c95e53d512619935b6f23929581f7cb9a24063",
+   "tamanho": 883,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/e21cfeb0b2e2cd365bf8b44662c95e53d512619935b6f23929581f7cb9a24063.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Banco.glb",
+   "sha256": "57cc565daf67d83b0f266f606f44eebb3a92490e6d7cda95bd0861bc3f034a01",
+   "tamanho": 37488,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/57cc565daf67d83b0f266f606f44eebb3a92490e6d7cda95bd0861bc3f034a01.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Bau_Grande.glb",
+   "sha256": "7d50517137c27eb4705e9072a7e1b5e805277c230701917814609fc5e71c2539",
+   "tamanho": 44780,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/7d50517137c27eb4705e9072a7e1b5e805277c230701917814609fc5e71c2539.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Bau_Pequeno.glb",
+   "sha256": "1cafb3cb853da099a52e4a32134561f5f5ba9cc917658cb81b46b1fffde9fbc5",
+   "tamanho": 25728,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/1cafb3cb853da099a52e4a32134561f5f5ba9cc917658cb81b46b1fffde9fbc5.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Cabana.glb",
+   "sha256": "de2e06091940936dd303087947a8d6390e57d5458ff57d462a57f9ac65b51d00",
+   "tamanho": 263100,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/de2e06091940936dd303087947a8d6390e57d5458ff57d462a57f9ac65b51d00.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Cabana_Melhorada.glb",
+   "sha256": "0acc52a6541af425bc7fdca8077748afd89d1b7b33a421f89530f625b27697a9",
+   "tamanho": 529012,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/0acc52a6541af425bc7fdca8077748afd89d1b7b33a421f89530f625b27697a9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Cerca.glb",
+   "sha256": "1d711741c8a030130ae913a66100beabf1893d5c6c047236e0ad50beb1c19eb2",
+   "tamanho": 14932,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/1d711741c8a030130ae913a66100beabf1893d5c6c047236e0ad50beb1c19eb2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Fogueira.glb",
+   "sha256": "3f727c421f5546accc18bddf5211c69d1aedd9a1bc30b304d668e17d82e0b6a7",
+   "tamanho": 114280,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/3f727c421f5546accc18bddf5211c69d1aedd9a1bc30b304d668e17d82e0b6a7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Mesa.glb",
+   "sha256": "fd179e0802d0061ed1347f45957112f4ae5285d8083dc6702d61b7b1e0512f7d",
+   "tamanho": 23660,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/fd179e0802d0061ed1347f45957112f4ae5285d8083dc6702d61b7b1e0512f7d.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Pier.glb",
+   "sha256": "4359b7709f1befa3eb6caf6b3ca5e12f166a73389ecf7766f7eaf528d8f0baec",
+   "tamanho": 174736,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/4359b7709f1befa3eb6caf6b3ca5e12f166a73389ecf7766f7eaf528d8f0baec.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Poste_Luz.glb",
+   "sha256": "78c5c249b5e8d60ef97fb59ed13361154937caea59a44968990a095a78b32899",
+   "tamanho": 30152,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/78c5c249b5e8d60ef97fb59ed13361154937caea59a44968990a095a78b32899.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Rede.glb",
+   "sha256": "5273bf2e54d2fe69cd9c5b4122601c153e4fb49266e6df3fcde7cecfbe5a5615",
+   "tamanho": 130868,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.3.0/5273bf2e54d2fe69cd9c5b4122601c153e4fb49266e6df3fcde7cecfbe5a5615.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Torre.glb",
+   "sha256": "572424282dc4ed5ed9bde5baafb018eb9f6b6a16649d114d6c195909607ffa42",
+   "tamanho": 114268,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.1/572424282dc4ed5ed9bde5baafb018eb9f6b6a16649d114d6c195909607ffa42.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/models/props/Trampolim.glb",
+   "sha256": "850df9847617127dab131a2de6e2d908784be29896e15f7b9e86c04898ad8bcb",
+   "tamanho": 37752,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/850df9847617127dab131a2de6e2d908784be29896e15f7b9e86c04898ad8bcb.gz",
    "gz": true
   },
   {
@@ -1505,10 +2646,724 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/assets/pesca/album.webp",
+   "sha256": "ce29353ab683818b814db004912ffa616297943e10c91259731f940cf7a69911",
+   "tamanho": 92324,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.0/ce29353ab683818b814db004912ffa616297943e10c91259731f940cf7a69911.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P01.webp",
+   "sha256": "390d5546caf3e9ef27999e9b19678f9630b301b46aaddd0c7c12132962407cc9",
+   "tamanho": 1898,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/390d5546caf3e9ef27999e9b19678f9630b301b46aaddd0c7c12132962407cc9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P02.webp",
+   "sha256": "256d8874e1abf5224587bb6d810d845284fdedd19bb2ae0d28764ad2c5745f7f",
+   "tamanho": 1902,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/256d8874e1abf5224587bb6d810d845284fdedd19bb2ae0d28764ad2c5745f7f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P03.webp",
+   "sha256": "8bffb96736607c610f0589bf5493fae699945c2001825765f50cf2c805955487",
+   "tamanho": 2008,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/8bffb96736607c610f0589bf5493fae699945c2001825765f50cf2c805955487.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P04.webp",
+   "sha256": "8259fb532f3a1ee7eadae31c01e256f7c95ce46ec210290fe6d10ed60b4207f6",
+   "tamanho": 1804,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/8259fb532f3a1ee7eadae31c01e256f7c95ce46ec210290fe6d10ed60b4207f6.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P05.webp",
+   "sha256": "a9a39b13c3de3e233848b848ce90a4a1a597033432c047081b17deda92c7a6d7",
+   "tamanho": 2154,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/a9a39b13c3de3e233848b848ce90a4a1a597033432c047081b17deda92c7a6d7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P06.webp",
+   "sha256": "967192a92efeac11285a1cfb251aad7124dd492b4eb15c8370b22145851bf515",
+   "tamanho": 1600,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/967192a92efeac11285a1cfb251aad7124dd492b4eb15c8370b22145851bf515.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P07.webp",
+   "sha256": "659f2354795bdb5c559abdf2c8477f045a960006e34fede9ae4077818f959e08",
+   "tamanho": 1940,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/659f2354795bdb5c559abdf2c8477f045a960006e34fede9ae4077818f959e08.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P08.webp",
+   "sha256": "751bdac3843ae4ceae44698d760371bd082fe3909e9442d566dff7a8d327ed8a",
+   "tamanho": 1892,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/751bdac3843ae4ceae44698d760371bd082fe3909e9442d566dff7a8d327ed8a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P09.webp",
+   "sha256": "c2ed1d9ad8c4469c6425e1bc54eeecf71de4513f43fa1b0f62a621ddf5b63e2e",
+   "tamanho": 2104,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/c2ed1d9ad8c4469c6425e1bc54eeecf71de4513f43fa1b0f62a621ddf5b63e2e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P10.webp",
+   "sha256": "5110862963212f7d3154538440732422b5f0fb6394d59e86ab694ec5c1609595",
+   "tamanho": 1700,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/5110862963212f7d3154538440732422b5f0fb6394d59e86ab694ec5c1609595.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P11.webp",
+   "sha256": "f5423446114f761bc0a5da0759276dcdf97c7028be616463bd1becbc12b22375",
+   "tamanho": 1974,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/f5423446114f761bc0a5da0759276dcdf97c7028be616463bd1becbc12b22375.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P12.webp",
+   "sha256": "1c0b3a9f8ae0c51b7c6f906e550ef2fddafdb26a781466fa83ab879e3e19aa66",
+   "tamanho": 1836,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/1c0b3a9f8ae0c51b7c6f906e550ef2fddafdb26a781466fa83ab879e3e19aa66.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P13.webp",
+   "sha256": "54e6e03094686ff0eaf5888ff7e8ea99b864efe89a1b1d3c258ec53023a5e09a",
+   "tamanho": 1724,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/54e6e03094686ff0eaf5888ff7e8ea99b864efe89a1b1d3c258ec53023a5e09a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P14.webp",
+   "sha256": "825a7335862b9ad027ae21eca509eaf9fddbab1caea72196ee63338eeaac5f2a",
+   "tamanho": 2424,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/825a7335862b9ad027ae21eca509eaf9fddbab1caea72196ee63338eeaac5f2a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P15.webp",
+   "sha256": "37035aca12d645d1aa826eff154e6ad0bde0ee2374bb3284793edd3c228900c0",
+   "tamanho": 1956,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/37035aca12d645d1aa826eff154e6ad0bde0ee2374bb3284793edd3c228900c0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P16.webp",
+   "sha256": "8b058e9b24e148621800650f2f806fa6e794a86a85968237d13ee3aa25e74f3b",
+   "tamanho": 1810,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/8b058e9b24e148621800650f2f806fa6e794a86a85968237d13ee3aa25e74f3b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P17.webp",
+   "sha256": "f43e2009fc4d5b7f25773b05b3a5a4e9f676e6658d79b620535a9b80751c3f5c",
+   "tamanho": 2144,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/f43e2009fc4d5b7f25773b05b3a5a4e9f676e6658d79b620535a9b80751c3f5c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P18.webp",
+   "sha256": "edf7180bf566f8b8deb04b9e77ff62f65025231b3ca23876e52d8da7df35b777",
+   "tamanho": 1866,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/edf7180bf566f8b8deb04b9e77ff62f65025231b3ca23876e52d8da7df35b777.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P19.webp",
+   "sha256": "26b9d341539877107375cdcbf5a549af48246e8af1058771f2fa435d8ace9da7",
+   "tamanho": 2344,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/26b9d341539877107375cdcbf5a549af48246e8af1058771f2fa435d8ace9da7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P20.webp",
+   "sha256": "e7f647bcdaf453838c4076c431ccfac768d77300da6765edbad872b0a8811d57",
+   "tamanho": 2298,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/e7f647bcdaf453838c4076c431ccfac768d77300da6765edbad872b0a8811d57.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P21.webp",
+   "sha256": "b418bdb1fa2f03c04ae9d9fee390f41c604f62c8817de35c67c47f0ac6ec8b5a",
+   "tamanho": 1876,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/b418bdb1fa2f03c04ae9d9fee390f41c604f62c8817de35c67c47f0ac6ec8b5a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P22.webp",
+   "sha256": "d48b9ab2ee56d27698d8838e0e91cfa020e3ae69a4b002c40cb8f1058b1e4bed",
+   "tamanho": 2012,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/d48b9ab2ee56d27698d8838e0e91cfa020e3ae69a4b002c40cb8f1058b1e4bed.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P23.webp",
+   "sha256": "b0c4e9a18ba195b63276fc218defecedcd664ad0cf418969ec73a0378b81f61a",
+   "tamanho": 2384,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/b0c4e9a18ba195b63276fc218defecedcd664ad0cf418969ec73a0378b81f61a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P24.webp",
+   "sha256": "3e6b5d18844b7abe2e222f5afc98cd19e81e789fa0b74b563dc88fd461579e24",
+   "tamanho": 2006,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/3e6b5d18844b7abe2e222f5afc98cd19e81e789fa0b74b563dc88fd461579e24.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P25.webp",
+   "sha256": "88df2ee1cdb17a1f004886e7e5a6b1cec48f64decd9e1afc659c3860434942e1",
+   "tamanho": 1648,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/88df2ee1cdb17a1f004886e7e5a6b1cec48f64decd9e1afc659c3860434942e1.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P26.webp",
+   "sha256": "d8dae3de3b355377d7a7a550f7b1b0334677f52997b56242dc76f0569aadb4e0",
+   "tamanho": 2024,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/d8dae3de3b355377d7a7a550f7b1b0334677f52997b56242dc76f0569aadb4e0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P27.webp",
+   "sha256": "1eba94f056cda6a7688046513f3fea9b303b78af79f10f009d6d1bc7946e28d3",
+   "tamanho": 2284,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/1eba94f056cda6a7688046513f3fea9b303b78af79f10f009d6d1bc7946e28d3.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P28.webp",
+   "sha256": "97042259334ed74b88b9dc52047aecbf904ca4cb563b33465bc0a1bf539c325f",
+   "tamanho": 1834,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/97042259334ed74b88b9dc52047aecbf904ca4cb563b33465bc0a1bf539c325f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P29.webp",
+   "sha256": "fea6a8d4660d0a04f228732e05c1c3d29f0d866bde3a426494946dfdcc276680",
+   "tamanho": 2044,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/fea6a8d4660d0a04f228732e05c1c3d29f0d866bde3a426494946dfdcc276680.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P30.webp",
+   "sha256": "c3dc0c3553681a70392c25157956a21b41bbe609c4f15b7ae2ddec4f67eb7d63",
+   "tamanho": 1772,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/c3dc0c3553681a70392c25157956a21b41bbe609c4f15b7ae2ddec4f67eb7d63.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P31.webp",
+   "sha256": "a41e76a75d92031e566934321c4bee466c60adca32886ace195885238bd0785f",
+   "tamanho": 1880,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/a41e76a75d92031e566934321c4bee466c60adca32886ace195885238bd0785f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P32.webp",
+   "sha256": "56de9b4c8c62b24d711603212ad013f3d50610472c62bd8d4f76f947dfe87208",
+   "tamanho": 2438,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/56de9b4c8c62b24d711603212ad013f3d50610472c62bd8d4f76f947dfe87208.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P33.webp",
+   "sha256": "d65582fa769a2459126f1f5e1c12217136b876b8170f5c298b038e0ce0a276b8",
+   "tamanho": 2208,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/d65582fa769a2459126f1f5e1c12217136b876b8170f5c298b038e0ce0a276b8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P34.webp",
+   "sha256": "a302f7d068f80476bcef04d2306448d736006a12fb15a1209bdef903f6590df2",
+   "tamanho": 2542,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/a302f7d068f80476bcef04d2306448d736006a12fb15a1209bdef903f6590df2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P35.webp",
+   "sha256": "4514a00bd36e902f0ae279be248db5635844d05e7d45ea1e12bfa3c8b3143a53",
+   "tamanho": 2158,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/4514a00bd36e902f0ae279be248db5635844d05e7d45ea1e12bfa3c8b3143a53.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P36.webp",
+   "sha256": "587ffc3cdae32c2aca92b166a3fb9993de428e3d1a9e41cf7f788c2c5885adb2",
+   "tamanho": 1890,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/587ffc3cdae32c2aca92b166a3fb9993de428e3d1a9e41cf7f788c2c5885adb2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P37.webp",
+   "sha256": "13dc20f04c436db56066004d377fbc8362ab49598b7d45d37e620501a6e0a177",
+   "tamanho": 1284,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/13dc20f04c436db56066004d377fbc8362ab49598b7d45d37e620501a6e0a177.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P38.webp",
+   "sha256": "d59ce854e953b8ef57739a0f137d844d4c698900c1fe9ec289733493cc057074",
+   "tamanho": 1996,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/d59ce854e953b8ef57739a0f137d844d4c698900c1fe9ec289733493cc057074.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P39.webp",
+   "sha256": "ed04c8f952bac44a5f272b9c1b489e8264bc4498c437689e395c6ed98ebbfbb0",
+   "tamanho": 2294,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/ed04c8f952bac44a5f272b9c1b489e8264bc4498c437689e395c6ed98ebbfbb0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P40.webp",
+   "sha256": "4cc43a639cc00a3c9578be0958d0d17e0f5e6accd40a3aa9efbb0afe30b7dc5f",
+   "tamanho": 1812,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/4cc43a639cc00a3c9578be0958d0d17e0f5e6accd40a3aa9efbb0afe30b7dc5f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P41.webp",
+   "sha256": "31243babc2d3343c13327b3e5422ca6f04246c70417fdf4846c87afbc3d8794d",
+   "tamanho": 2110,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/31243babc2d3343c13327b3e5422ca6f04246c70417fdf4846c87afbc3d8794d.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P42.webp",
+   "sha256": "b150449e32ef3741471f5fe7b5364b1669358d86afcf37913c320f992d7858ba",
+   "tamanho": 1704,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/b150449e32ef3741471f5fe7b5364b1669358d86afcf37913c320f992d7858ba.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P43.webp",
+   "sha256": "8499ad5b3b042229881ecd901f2f68e9b7f6ca4bfe85322443e12dc9d2577657",
+   "tamanho": 2354,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/8499ad5b3b042229881ecd901f2f68e9b7f6ca4bfe85322443e12dc9d2577657.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P44.webp",
+   "sha256": "b0741994fe20fc10bc8cc7fc1d0872e185b37368dc0bc5bbc33d2e866e47286d",
+   "tamanho": 2100,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/b0741994fe20fc10bc8cc7fc1d0872e185b37368dc0bc5bbc33d2e866e47286d.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P45.webp",
+   "sha256": "7e4e47c16b8aa2806165fa91bf69345fa7b05ebf2f772212fed79b1b7fe0dec2",
+   "tamanho": 2290,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/7e4e47c16b8aa2806165fa91bf69345fa7b05ebf2f772212fed79b1b7fe0dec2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P46.webp",
+   "sha256": "5206b26201fc08e3cc916591609f0e4d6352b4cfd63e962b784ed5dd1d9c304f",
+   "tamanho": 2152,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/5206b26201fc08e3cc916591609f0e4d6352b4cfd63e962b784ed5dd1d9c304f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P47.webp",
+   "sha256": "3b0013e6cb161d93cdfba98f77ca17d3acae7ef9aa9facff1d04f79bf62a4a1c",
+   "tamanho": 1856,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/3b0013e6cb161d93cdfba98f77ca17d3acae7ef9aa9facff1d04f79bf62a4a1c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P48.webp",
+   "sha256": "53cc150e0a149792f8c0863c1e787d12788c95d9d32ec8da4c8fd2378971ca16",
+   "tamanho": 1394,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/53cc150e0a149792f8c0863c1e787d12788c95d9d32ec8da4c8fd2378971ca16.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P49.webp",
+   "sha256": "713690b6356a755e58019354e6b8332cd3f89bcc753537cc1603853a8cdfc53c",
+   "tamanho": 2026,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/713690b6356a755e58019354e6b8332cd3f89bcc753537cc1603853a8cdfc53c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P50.webp",
+   "sha256": "84a2907f3b79e5bd1759a895b2e6a1b7aca6d0bc3fb8cea39e84c304ebd74bd9",
+   "tamanho": 2120,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/84a2907f3b79e5bd1759a895b2e6a1b7aca6d0bc3fb8cea39e84c304ebd74bd9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P51.webp",
+   "sha256": "19d11fdd9aa17dab3ebe8613fc0b13b2c7557f496c553521f04b428aff2551f5",
+   "tamanho": 2250,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/19d11fdd9aa17dab3ebe8613fc0b13b2c7557f496c553521f04b428aff2551f5.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P52.webp",
+   "sha256": "0154a60d60f87e0f2eee6829bef242f36b826fb61d5f7e89d49e5a96ad7d0785",
+   "tamanho": 1976,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/0154a60d60f87e0f2eee6829bef242f36b826fb61d5f7e89d49e5a96ad7d0785.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P53.webp",
+   "sha256": "20424cd259e75180d4b417c34a73a01ffeb38907e87699a583fffe89cf8b8d5a",
+   "tamanho": 1912,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/20424cd259e75180d4b417c34a73a01ffeb38907e87699a583fffe89cf8b8d5a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/pesca/fotos/P54.webp",
+   "sha256": "1979caeb6c6058991f359eae4f6e0141a221de9a6a65529925a454b63e531ed4",
+   "tamanho": 2108,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.21.1/1979caeb6c6058991f359eae4f6e0141a221de9a6a65529925a454b63e531ed4.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/cadeado.svg",
+   "sha256": "ed50961bb0c29979bb6658596188690c9c60142b830230027c5ce676d372b787",
+   "tamanho": 1188,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/ed50961bb0c29979bb6658596188690c9c60142b830230027c5ce676d372b787.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/chuva.svg",
+   "sha256": "11248fedeececc3d8d765702871c3dde8b312459aad54923fbd9d8a2030234a9",
+   "tamanho": 1118,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/11248fedeececc3d8d765702871c3dde8b312459aad54923fbd9d8a2030234a9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/banco.png",
+   "sha256": "06e75f2812885cc5ac1b33efab4f329809efb7026aef7e0656ae8b9b409af3b9",
+   "tamanho": 19496,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/06e75f2812885cc5ac1b33efab4f329809efb7026aef7e0656ae8b9b409af3b9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/bau_grande.png",
+   "sha256": "0c2fe60f7dd8db849ce23183e25f84a6dd1374a54e316aaa1379700b924c9107",
+   "tamanho": 19330,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/0c2fe60f7dd8db849ce23183e25f84a6dd1374a54e316aaa1379700b924c9107.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/bau_pequeno.png",
+   "sha256": "b5b6828827f9cd92fa318dfdf5fdcb6f1c49020c2595d2e7de5ef7aced0242e6",
+   "tamanho": 18025,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/b5b6828827f9cd92fa318dfdf5fdcb6f1c49020c2595d2e7de5ef7aced0242e6.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/cabana.png",
+   "sha256": "ef3b5d19f09d7d1b0d39423ce02c10fc9ace7b3a0b1f1edc248b84bcc5ba8130",
+   "tamanho": 22081,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/ef3b5d19f09d7d1b0d39423ce02c10fc9ace7b3a0b1f1edc248b84bcc5ba8130.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/cerca.png",
+   "sha256": "76a4003bd108eeec38e701ee3503b434670ab9680b3020ca2212f636f6ab05b0",
+   "tamanho": 6140,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/76a4003bd108eeec38e701ee3503b434670ab9680b3020ca2212f636f6ab05b0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/fogueira.png",
+   "sha256": "b712a6c442c6360ca05638e7163fead06323e76f2d2a1346560200378602e928",
+   "tamanho": 12270,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/b712a6c442c6360ca05638e7163fead06323e76f2d2a1346560200378602e928.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/melhoria_cabana.png",
+   "sha256": "f348e938c26a1bac124f79010423cda3f101c1f10729dfe77a913c56aa0e80f6",
+   "tamanho": 22990,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/f348e938c26a1bac124f79010423cda3f101c1f10729dfe77a913c56aa0e80f6.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/mesa.png",
+   "sha256": "45d3ec4dc2a6f70a4c4156328953b57480d80a88c6fac60bae91562fea90eefe",
+   "tamanho": 16939,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/45d3ec4dc2a6f70a4c4156328953b57480d80a88c6fac60bae91562fea90eefe.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/pier.png",
+   "sha256": "ac7c90cb725146ef862195487094ca487a17e15e2fe8e2b5c49c90bc0af080c0",
+   "tamanho": 16843,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/ac7c90cb725146ef862195487094ca487a17e15e2fe8e2b5c49c90bc0af080c0.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/poste.png",
+   "sha256": "788c0c30151e5e215e074b70343a7467cd0f27335baa793f347c2206f1edd056",
+   "tamanho": 10243,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/788c0c30151e5e215e074b70343a7467cd0f27335baa793f347c2206f1edd056.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/rede.png",
+   "sha256": "dab928f5d2e9b2a3d969fb4135d9b66bc8c3c9182fe6eb4c3d51bfd1639af016",
+   "tamanho": 14347,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.4/dab928f5d2e9b2a3d969fb4135d9b66bc8c3c9182fe6eb4c3d51bfd1639af016.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/torre.png",
+   "sha256": "abd09a21295d836b7e590d4c7efb1c6285cffeecfea8db8f0d2dc19182639308",
+   "tamanho": 11802,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/abd09a21295d836b7e590d4c7efb1c6285cffeecfea8db8f0d2dc19182639308.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/construcoes/trampolim.png",
+   "sha256": "5cc82212fba04be845acba879b578fbd825ef3dbc544e6dd13080b71bbde8e76",
+   "tamanho": 8074,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/5cc82212fba04be845acba879b578fbd825ef3dbc544e6dd13080b71bbde8e76.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/gema.png",
+   "sha256": "2fc011bd3639f6fd8d68c536df46a96e1058cc715259921c3e007424f919eebf",
+   "tamanho": 134,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.8.0/2fc011bd3639f6fd8d68c536df46a96e1058cc715259921c3e007424f919eebf.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/gestos.svg",
+   "sha256": "6c69a6cd89da8d5ce7ccbc261082ce864fccecca4dbd50d7e3c1fe68ce5242a9",
+   "tamanho": 3372,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.22.0/6c69a6cd89da8d5ce7ccbc261082ce864fccecca4dbd50d7e3c1fe68ce5242a9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Brasil.jpg",
+   "sha256": "b762fd9e43d714862a09efcb32f43dfd28c2b41e3b57d1b56ecd32040f779a17",
+   "tamanho": 23673,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/b762fd9e43d714862a09efcb32f43dfd28c2b41e3b57d1b56ecd32040f779a17.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Floresta01.jpg",
+   "sha256": "2327e363f02d04371bf105424d5f917fe91e2c5e62004820b49a042244adf139",
+   "tamanho": 24751,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/2327e363f02d04371bf105424d5f917fe91e2c5e62004820b49a042244adf139.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Floresta02.jpg",
+   "sha256": "f4beb9d83af3a1c7b0006d34b5787d672f24285a3ef4846e3aba530900338001",
+   "tamanho": 22930,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/f4beb9d83af3a1c7b0006d34b5787d672f24285a3ef4846e3aba530900338001.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Floresta03.jpg",
+   "sha256": "1b431a1c49c7f1871ed2540d2d2f9ec3d4d0976b7ffdf51fa8634fd7a893d931",
+   "tamanho": 23858,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/1b431a1c49c7f1871ed2540d2d2f9ec3d4d0976b7ffdf51fa8634fd7a893d931.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Gelo01.jpg",
+   "sha256": "ac2953719d129121697d36dbf6f1a6e666fc9644062e76c306015792c12b471e",
+   "tamanho": 25192,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/ac2953719d129121697d36dbf6f1a6e666fc9644062e76c306015792c12b471e.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Gelo02.jpg",
+   "sha256": "286e608204f6943a5c3a770c24c136ab2d5a4458f5c2ed69c4518e3f8cba8ea8",
+   "tamanho": 22985,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/286e608204f6943a5c3a770c24c136ab2d5a4458f5c2ed69c4518e3f8cba8ea8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Gelo03.jpg",
+   "sha256": "447b095697c6bbe581b6971b4b40dd96446fbc0ad78c8eea803c69b8ce8dc18b",
+   "tamanho": 25501,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/447b095697c6bbe581b6971b4b40dd96446fbc0ad78c8eea803c69b8ce8dc18b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Gelo04.jpg",
+   "sha256": "fa60a6fd7e5895ad14b0bbb10541add3e7954bb853a3a02563d54c277fc750f2",
+   "tamanho": 23767,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/fa60a6fd7e5895ad14b0bbb10541add3e7954bb853a3a02563d54c277fc750f2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Gelo05.jpg",
+   "sha256": "0b2389c46c187493f6ec85721270b6e29ee1cd311a5b95197faa03a76a1f8b3a",
+   "tamanho": 24372,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/0b2389c46c187493f6ec85721270b6e29ee1cd311a5b95197faa03a76a1f8b3a.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Lagoa01.jpg",
+   "sha256": "5e07a16c6826b6af3e2a56938054f1c74a54bedf81a5421f6dee9fe0152aa361",
+   "tamanho": 24079,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/5e07a16c6826b6af3e2a56938054f1c74a54bedf81a5421f6dee9fe0152aa361.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Lagoa02.jpg",
+   "sha256": "58f5037f460e3fc99c992e883070fa718627003716708faad0f8dedef8de33af",
+   "tamanho": 23312,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/58f5037f460e3fc99c992e883070fa718627003716708faad0f8dedef8de33af.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Lagoa03.jpg",
+   "sha256": "3332bb7e4c6af4c1d65fc3a9f31c62e65275e6b457fe20611eea73eb5378f054",
+   "tamanho": 24218,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/3332bb7e4c6af4c1d65fc3a9f31c62e65275e6b457fe20611eea73eb5378f054.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Lagoa04.jpg",
+   "sha256": "31698f82ed78c714a4e0ecc83e638aace2d9a698e32dc34c9d1448f2396e07f9",
+   "tamanho": 24564,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.9.0/31698f82ed78c714a4e0ecc83e638aace2d9a698e32dc34c9d1448f2396e07f9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/MeiaLua.jpg",
+   "sha256": "80c37f3eded5e1d0ea06b5a5b7cae7a862544cdebe7a7f501b7a974a4cb76978",
+   "tamanho": 21592,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/80c37f3eded5e1d0ea06b5a5b7cae7a862544cdebe7a7f501b7a974a4cb76978.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Outono01.jpg",
+   "sha256": "d62800c3be3c91fc5bc75463f0a2b14303c30083660719dd79bc08e80fb87fb5",
+   "tamanho": 25295,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/d62800c3be3c91fc5bc75463f0a2b14303c30083660719dd79bc08e80fb87fb5.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Outono02.jpg",
+   "sha256": "05797bb616a996c63906ae9aed4097218dbc8c96de391f0b72ad2fc75bf8a7d9",
+   "tamanho": 22694,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/05797bb616a996c63906ae9aed4097218dbc8c96de391f0b72ad2fc75bf8a7d9.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Outono03.jpg",
+   "sha256": "0801d2b9692e4cfc4fae29e02435513f0ac7e0ec0a165047a0e14251ba1dc22f",
+   "tamanho": 24818,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/0801d2b9692e4cfc4fae29e02435513f0ac7e0ec0a165047a0e14251ba1dc22f.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Outono04.jpg",
+   "sha256": "63150f5ffd828e81a1fb6d1fb2af0f21f973268aadebc741aa4b997f119f5fe2",
+   "tamanho": 23217,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/63150f5ffd828e81a1fb6d1fb2af0f21f973268aadebc741aa4b997f119f5fe2.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Outono05.jpg",
+   "sha256": "a740f745c0004103fefbcaa5936acdc464335efdf62f6d70e72624a1ddff7294",
+   "tamanho": 23734,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/a740f745c0004103fefbcaa5936acdc464335efdf62f6d70e72624a1ddff7294.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/ilhas/Sol.jpg",
+   "sha256": "79a080836e0db823cbf4a2c95a9165e97abcd718b3130279d12b3be1d36fa021",
+   "tamanho": 25574,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.4.0/79a080836e0db823cbf4a2c95a9165e97abcd718b3130279d12b3be1d36fa021.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/lua.svg",
+   "sha256": "2f7bc5c815b5cb3869303cfa547cc27cb7ddc9f59d1cb4a8b72a3d4e218036d7",
+   "tamanho": 1425,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/2f7bc5c815b5cb3869303cfa547cc27cb7ddc9f59d1cb4a8b72a3d4e218036d7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/machado.png",
+   "sha256": "f95efaa5cd2c2b5f3672153aa16f6d5140c20c8d3ba785f10ca9b57e505342c1",
+   "tamanho": 4193,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/f95efaa5cd2c2b5f3672153aa16f6d5140c20c8d3ba785f10ca9b57e505342c1.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/mapa.svg",
+   "sha256": "b75cdabea3e10654084ec7dc3c23067d8edad0168779988255e6cebb166067d3",
+   "tamanho": 4116,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/b75cdabea3e10654084ec7dc3c23067d8edad0168779988255e6cebb166067d3.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/microfone-mudo.svg",
+   "sha256": "c6daef7b84e9ed82b679b8491bea1b979203dbad776e71d5a1150693fe6bc65c",
+   "tamanho": 1929,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/c6daef7b84e9ed82b679b8491bea1b979203dbad776e71d5a1150693fe6bc65c.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/microfone.svg",
+   "sha256": "7168a1e70c97c10690430609a7090adad9aaea1d4f563e45995350a247362fa8",
+   "tamanho": 1376,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/7168a1e70c97c10690430609a7090adad9aaea1d4f563e45995350a247362fa8.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/nevoa.svg",
+   "sha256": "ebca34f378e0dd252aa486ce0e7513702e35a3a1df528ce2bb3e751bf0ab0a4b",
+   "tamanho": 482,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/ebca34f378e0dd252aa486ce0e7513702e35a3a1df528ce2bb3e751bf0ab0a4b.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/picareta.png",
+   "sha256": "c72b52e083c4a8f2ea74b4070210306c3015b8cdb6a6db13ae9b58347c5bf716",
+   "tamanho": 3947,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.10.0/c72b52e083c4a8f2ea74b4070210306c3015b8cdb6a6db13ae9b58347c5bf716.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/assets/ui/sol.svg",
+   "sha256": "0c63a37536277f74b02baea7c0996a47bca6951b843ebbf6490d46493d04b7db",
+   "tamanho": 1187,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/0c63a37536277f74b02baea7c0996a47bca6951b843ebbf6490d46493d04b7db.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/assets/ui/vara.png",
    "sha256": "d5f6f10ae7a5d048bc901919b603cec0311c5f7bffc735e0694f9cca154ff615",
    "tamanho": 4926,
    "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/d5f6f10ae7a5d048bc901919b603cec0311c5f7bffc735e0694f9cca154ff615.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/fonts/OFL-PixelifySans.txt",
+   "sha256": "b66ba46f511a851ab09998b5a5a9fdbb102545a3864cb993095e1745996873a7",
+   "tamanho": 4488,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/b66ba46f511a851ab09998b5a5a9fdbb102545a3864cb993095e1745996873a7.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/fonts/PixelifySans.ttf",
+   "sha256": "9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5",
+   "tamanho": 79160,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/9ba86cd010a4de309d263ceff8e8044092c9db7efda869620cb9ff1c4389e8a5.gz",
    "gz": true
   },
   {
@@ -1526,59 +3381,94 @@
    "gz": true
   },
   {
+   "caminho": "resources/app/web/fonts/numeros-400.ttf",
+   "sha256": "974681954d847f54b122a1ee1e1c23c76d7cfb2a2e62644eaa9a33ab1f7469da",
+   "tamanho": 3556,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.12.0/974681954d847f54b122a1ee1e1c23c76d7cfb2a2e62644eaa9a33ab1f7469da.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/fonts/numeros-700.ttf",
+   "sha256": "f8292e7d116c0239401d62176583dbd09a42689f940ec9509710d580194cd7ee",
+   "tamanho": 3556,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.12.0/f8292e7d116c0239401d62176583dbd09a42689f940ec9509710d580194cd7ee.gz",
+   "gz": true
+  },
+  {
    "caminho": "resources/app/web/game.js",
-   "sha256": "c439aed50fbe573a55c22c71b160d649345ed58583008492aea6984644f8f60b",
-   "tamanho": 1268506,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/c439aed50fbe573a55c22c71b160d649345ed58583008492aea6984644f8f60b.gz",
+   "sha256": "ed3df466921813874e58d663fa55d582f249ccc4e6b17552f7a9713e1af44661",
+   "tamanho": 2076857,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/ed3df466921813874e58d663fa55d582f249ccc4e6b17552f7a9713e1af44661.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/index.html",
-   "sha256": "a52fd3911ac7d9f4973bed941a0043df2ad7505e0af961ceef566f86acd086d1",
-   "tamanho": 12318,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/a52fd3911ac7d9f4973bed941a0043df2ad7505e0af961ceef566f86acd086d1.gz",
+   "sha256": "1f85feca829a5ff8bfed164624c83e25a73bc5db6cf43a9ed5a281aeaa8af936",
+   "tamanho": 21861,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/1f85feca829a5ff8bfed164624c83e25a73bc5db6cf43a9ed5a281aeaa8af936.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/manifest.webmanifest",
+   "sha256": "e002023fff97c920c4fe7a9087e83d7a907153a7fd6034aff7e9458134f0c688",
+   "tamanho": 445,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/e002023fff97c920c4fe7a9087e83d7a907153a7fd6034aff7e9458134f0c688.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/src/outono/Nunito.woff2",
+   "sha256": "fa89300b9bbb3bd0f60d6991aa055965d98e2ccca27bf8688fe0c39cdc796846",
+   "tamanho": 16228,
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.0/fa89300b9bbb3bd0f60d6991aa055965d98e2ccca27bf8688fe0c39cdc796846.gz",
+   "gz": true
+  },
+  {
+   "caminho": "resources/app/web/src/outono/OFL.txt",
+   "sha256": "b1bebaea6cbe6daafc7733dff59b31d18e0b5125453f3017df03ae6794d604c2",
+   "tamanho": 4584,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/b1bebaea6cbe6daafc7733dff59b31d18e0b5125453f3017df03ae6794d604c2.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/styles.css",
-   "sha256": "833de711b9335fc5e6762971da0bf12802a6439a8eb4c67022384cd75a74247b",
-   "tamanho": 38502,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/833de711b9335fc5e6762971da0bf12802a6439a8eb4c67022384cd75a74247b.gz",
+   "sha256": "c6d122621af2444f30bb796fb2fed6d68ebfab872a85d34e3c42705508b08b9c",
+   "tamanho": 135641,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.30.0/c6d122621af2444f30bb796fb2fed6d68ebfab872a85d34e3c42705508b08b9c.gz",
    "gz": true
   },
   {
    "caminho": "snapshot_blob.bin",
    "sha256": "081686c6c738b405e125b88d0809ef8de4d88a1c4b2fbe07df585685d54f08f0",
    "tamanho": 374568,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/081686c6c738b405e125b88d0809ef8de4d88a1c4b2fbe07df585685d54f08f0.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/081686c6c738b405e125b88d0809ef8de4d88a1c4b2fbe07df585685d54f08f0.gz",
    "gz": true
   },
   {
    "caminho": "v8_context_snapshot.bin",
    "sha256": "0998a9990afa4a5c147649c1a1e698eb66b3a8429d674f9539b228ca661cf22d",
    "tamanho": 753600,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/0998a9990afa4a5c147649c1a1e698eb66b3a8429d674f9539b228ca661cf22d.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/0998a9990afa4a5c147649c1a1e698eb66b3a8429d674f9539b228ca661cf22d.gz",
    "gz": true
   },
   {
    "caminho": "vk_swiftshader.dll",
    "sha256": "51a709fb29bf4db95d363f15217cca42918db1a7bcfce856616e77ef6c0a183b",
    "tamanho": 5456896,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/51a709fb29bf4db95d363f15217cca42918db1a7bcfce856616e77ef6c0a183b.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/51a709fb29bf4db95d363f15217cca42918db1a7bcfce856616e77ef6c0a183b.gz",
    "gz": true
   },
   {
    "caminho": "vk_swiftshader_icd.json",
    "sha256": "32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9",
    "tamanho": 106,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/32d83ff113fef532a9f97e0d2831f8656628ab1c99e9060f0332b1532839afd9.gz",
    "gz": true
   },
   {
    "caminho": "vulkan-1.dll",
    "sha256": "3f489071006ba4e78cde976f74cea5a25ee76d4d318742bb15b03bd9ad3e2ae2",
    "tamanho": 957440,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.2.0/3f489071006ba4e78cde976f74cea5a25ee76d4d318742bb15b03bd9ad3e2ae2.gz",
+   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v1.2.3/3f489071006ba4e78cde976f74cea5a25ee76d4d318742bb15b03bd9ad3e2ae2.gz",
    "gz": true
   }
  ]
