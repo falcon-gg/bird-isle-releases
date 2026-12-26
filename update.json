@@ -1,16 +1,16 @@
 {
  "jogo": "Bird Isle",
- "versao": "1.32.3",
- "data": "2026-12-26T13:22:00.678Z",
+ "versao": "1.32.4",
+ "data": "2026-12-26T14:33:01.429Z",
  "executavel": "Bird Isle.exe",
- "notas": "Estamina infinita no voo, ligada pelo painel do Adm Abuse.",
- "anterior": "1.32.2",
+ "notas": "Tag JOJO, que o Owner libera quando quiser.",
+ "anterior": "1.32.3",
  "arquivos": [
   {
    "caminho": "Bird Isle.exe",
-   "sha256": "f71007ff8d71902007d5571674067c52aa186a75585d71cac9e7aac3134413d8",
+   "sha256": "d27ffcd447a3c6d42bea8b32cf7145c3a58b9cde929c9204b52a23ddac858a2f",
    "tamanho": 250901504,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.3/f71007ff8d71902007d5571674067c52aa186a75585d71cac9e7aac3134413d8.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.4/d27ffcd447a3c6d42bea8b32cf7145c3a58b9cde929c9204b52a23ddac858a2f.gz",
    "gz": true
   },
   {
@@ -484,9 +484,9 @@
   },
   {
    "caminho": "resources/app/package.json",
-   "sha256": "f60851b455ed0deb50fe3ddb49155e621db38419b38c82ae478deb1dab52a2f0",
+   "sha256": "9a0cc253f46fd11db1bb80ef225b5ea82d06071da7383ebad75206409929937f",
    "tamanho": 446,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.3/f60851b455ed0deb50fe3ddb49155e621db38419b38c82ae478deb1dab52a2f0.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.4/9a0cc253f46fd11db1bb80ef225b5ea82d06071da7383ebad75206409929937f.gz",
    "gz": true
   },
   {
@@ -3396,9 +3396,9 @@
   },
   {
    "caminho": "resources/app/web/game.js",
-   "sha256": "05b30adf0cf919674b767acd230e11000178fe635358a29282c1083a324b8d58",
-   "tamanho": 2134746,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.3/05b30adf0cf919674b767acd230e11000178fe635358a29282c1083a324b8d58.gz",
+   "sha256": "2c39017ca579a5f70e7a95f7924aeeec08354a3b8441d62d8c806a6cf65c5600",
+   "tamanho": 2136251,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.4/2c39017ca579a5f70e7a95f7924aeeec08354a3b8441d62d8c806a6cf65c5600.gz",
    "gz": true
   },
   {
@@ -3431,9 +3431,9 @@
   },
   {
    "caminho": "resources/app/web/styles.css",
-   "sha256": "6d2b669f45e3ca11e12765944f15202d11ae338dfb41febfb04523af3c7eae68",
-   "tamanho": 144596,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.0/6d2b669f45e3ca11e12765944f15202d11ae338dfb41febfb04523af3c7eae68.gz",
+   "sha256": "81b888531b8762853f64b211fbd7090e9d63629e7f41df67519c318afa52cf7e",
+   "tamanho": 144718,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.4/81b888531b8762853f64b211fbd7090e9d63629e7f41df67519c318afa52cf7e.gz",
    "gz": true
   },
   {
