@@ -1,16 +1,16 @@
 {
  "jogo": "Bird Isle",
- "versao": "1.32.2",
- "data": "2026-12-26T13:04:50.652Z",
+ "versao": "1.32.3",
+ "data": "2026-12-26T13:22:00.678Z",
  "executavel": "Bird Isle.exe",
- "notas": "Sala ADMAB, sempre aberta: o código e o link são sempre os mesmos.",
- "anterior": "1.32.1",
+ "notas": "Estamina infinita no voo, ligada pelo painel do Adm Abuse.",
+ "anterior": "1.32.2",
  "arquivos": [
   {
    "caminho": "Bird Isle.exe",
-   "sha256": "9fa0c0fb779b953e59023c89b7c15e14ccd91cd83c2a89edd9bb5c3408ff105f",
+   "sha256": "f71007ff8d71902007d5571674067c52aa186a75585d71cac9e7aac3134413d8",
    "tamanho": 250901504,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.2/9fa0c0fb779b953e59023c89b7c15e14ccd91cd83c2a89edd9bb5c3408ff105f.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.3/f71007ff8d71902007d5571674067c52aa186a75585d71cac9e7aac3134413d8.gz",
    "gz": true
   },
   {
@@ -484,9 +484,9 @@
   },
   {
    "caminho": "resources/app/package.json",
-   "sha256": "5dd92c246001078da4a6589289b56793c4032e338cf33283ffce7f0d99a644a6",
+   "sha256": "f60851b455ed0deb50fe3ddb49155e621db38419b38c82ae478deb1dab52a2f0",
    "tamanho": 446,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.2/5dd92c246001078da4a6589289b56793c4032e338cf33283ffce7f0d99a644a6.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.3/f60851b455ed0deb50fe3ddb49155e621db38419b38c82ae478deb1dab52a2f0.gz",
    "gz": true
   },
   {
@@ -3396,9 +3396,9 @@
   },
   {
    "caminho": "resources/app/web/game.js",
-   "sha256": "96fa492539c804b2c3d6a10c4cef11453611a96d7d34e090e968ca5f034eea6b",
-   "tamanho": 2133043,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.2/96fa492539c804b2c3d6a10c4cef11453611a96d7d34e090e968ca5f034eea6b.gz",
+   "sha256": "05b30adf0cf919674b767acd230e11000178fe635358a29282c1083a324b8d58",
+   "tamanho": 2134746,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.32.3/05b30adf0cf919674b767acd230e11000178fe635358a29282c1083a324b8d58.gz",
    "gz": true
   },
   {
