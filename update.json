@@ -1,16 +1,16 @@
 {
  "jogo": "Bird Isle",
- "versao": "1.40.0",
- "data": "2026-12-28T22:07:00.447Z",
+ "versao": "1.40.1",
+ "data": "2026-12-28T22:20:39.816Z",
  "executavel": "Bird Isle.exe",
- "notas": "Consertos no 3D: árvore na frente da câmera não vira mais pedaços voando, nada solto no ar e sombra das árvores mais clara. Música nova no menu e na sala. Skin Rasga-Céu, que só o Owner entrega.",
- "anterior": "1.39.0",
+ "notas": "Consertos: acabaram os riscos escuros no chão, o mato não se desmancha mais em bloquinhos nem atravessa a toalha do piquenique, e no iPad a parte de cima da tela não fica mais embaçada.",
+ "anterior": "1.40.0",
  "arquivos": [
   {
    "caminho": "Bird Isle.exe",
-   "sha256": "ed3c7d287af0d2566082208ccb28d30bb5c7b8ac873498ecab6f735c1f154cd6",
+   "sha256": "45ad2bca3d9e505449dc3df6edd96c07f3c3494f70f3f5878cc7e7f91d152bc4",
    "tamanho": 250901504,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.0/ed3c7d287af0d2566082208ccb28d30bb5c7b8ac873498ecab6f735c1f154cd6.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.1/45ad2bca3d9e505449dc3df6edd96c07f3c3494f70f3f5878cc7e7f91d152bc4.gz",
    "gz": true
   },
   {
@@ -484,9 +484,9 @@
   },
   {
    "caminho": "resources/app/package.json",
-   "sha256": "a97d3b4194a157e10e147c4124e5b77277d72bec9776d00db986eef422b33073",
+   "sha256": "f00ee7f6b98059087b07d3db617a96a69ce4106c1a5ef7d3e9a66069451b185a",
    "tamanho": 446,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.0/a97d3b4194a157e10e147c4124e5b77277d72bec9776d00db986eef422b33073.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.1/f00ee7f6b98059087b07d3db617a96a69ce4106c1a5ef7d3e9a66069451b185a.gz",
    "gz": true
   },
   {
@@ -3410,9 +3410,9 @@
   },
   {
    "caminho": "resources/app/web/game.js",
-   "sha256": "768cbd9487ee0fd71331caceb6c68e08399e67918861f1f066c2814fbab25599",
-   "tamanho": 2468302,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.0/768cbd9487ee0fd71331caceb6c68e08399e67918861f1f066c2814fbab25599.gz",
+   "sha256": "cd2ee70ac046a364ef270096f983cbdf9f498f6e055e8e6baabfe10942ef5e4f",
+   "tamanho": 2468747,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.1/cd2ee70ac046a364ef270096f983cbdf9f498f6e055e8e6baabfe10942ef5e4f.gz",
    "gz": true
   },
   {
@@ -3445,9 +3445,9 @@
   },
   {
    "caminho": "resources/app/web/styles.css",
-   "sha256": "f1aefcd5276909309b1d988b7bbecc0b9abcb087f067e63396cf12423fc1e37d",
-   "tamanho": 190379,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/f1aefcd5276909309b1d988b7bbecc0b9abcb087f067e63396cf12423fc1e37d.gz",
+   "sha256": "08944cd1caf55db389d139422e1b8185dd38567874a2850d10cd54881dd30bd8",
+   "tamanho": 190877,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.40.1/08944cd1caf55db389d139422e1b8185dd38567874a2850d10cd54881dd30bd8.gz",
    "gz": true
   },
   {
