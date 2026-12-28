@@ -1,16 +1,16 @@
 {
  "jogo": "Bird Isle",
- "versao": "1.38.0",
- "data": "2026-12-28T15:49:39.579Z",
+ "versao": "1.39.0",
+ "data": "2026-12-28T17:38:34.060Z",
  "executavel": "Bird Isle.exe",
- "notas": "História nova: O Mapa em Branco, o mistério do Capitão Remo, com pistas em cada ilha e filme no final. As 20 ilhas ficaram maiores, com mais campo aberto. Visual novo: sol em blocos, pôr do sol de cinema e árvores em bloquinhos. Acabou o borrão atrás das árvores. Consertos nas salas, nos saves, no barco e nas telas do celular.",
- "anterior": "1.37.0",
+ "notas": "Seis varas de pesca novas: cada uma nasce de uma missão e tem um poder só dela. Quem já tinha vara continua com a sua. As ilhas voltaram a ter bastante árvore. O jogo ficou mais solto no celular.",
+ "anterior": "1.38.0",
  "arquivos": [
   {
    "caminho": "Bird Isle.exe",
-   "sha256": "4bf4d613e819b89add7190d0d82a537349db88afd2d70d22f7c452a350397647",
+   "sha256": "83660b403e098f0cfdd363e3e843df72e2670cdb5595962798caaa7ad6c76fd8",
    "tamanho": 250901504,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/4bf4d613e819b89add7190d0d82a537349db88afd2d70d22f7c452a350397647.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/83660b403e098f0cfdd363e3e843df72e2670cdb5595962798caaa7ad6c76fd8.gz",
    "gz": true
   },
   {
@@ -484,9 +484,9 @@
   },
   {
    "caminho": "resources/app/package.json",
-   "sha256": "fbb5db6ab86fb3ded1e6f089bc753e1d45ebb925c9b15644d4225694c711b498",
+   "sha256": "22aaf4fd209f184ca55db81ff5d3de96cc14e72b63f14f777c600d24cbb22c5d",
    "tamanho": 446,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/fbb5db6ab86fb3ded1e6f089bc753e1d45ebb925c9b15644d4225694c711b498.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/22aaf4fd209f184ca55db81ff5d3de96cc14e72b63f14f777c600d24cbb22c5d.gz",
    "gz": true
   },
   {
@@ -988,149 +988,149 @@
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa01.glb",
-   "sha256": "25070b31b4d0707cbe8459c1776cc5d51383cff512e001566a1f6659a0ebb47a",
-   "tamanho": 3005988,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/25070b31b4d0707cbe8459c1776cc5d51383cff512e001566a1f6659a0ebb47a.gz",
+   "sha256": "0c76ab0470e29fa434f0e0ca86b8a57a8915fd1d4f86b8c6a244462ac9601994",
+   "tamanho": 3169384,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/0c76ab0470e29fa434f0e0ca86b8a57a8915fd1d4f86b8c6a244462ac9601994.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa02.glb",
-   "sha256": "fb06564779f01f119209c96c7a6be7592ebcd9d806182f9cf0a81b825b340818",
-   "tamanho": 2789964,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/fb06564779f01f119209c96c7a6be7592ebcd9d806182f9cf0a81b825b340818.gz",
+   "sha256": "42ea20ffc113f53c7e7924b70d0dd387549ac2984d50388a05c579791f2ab9c4",
+   "tamanho": 2942316,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/42ea20ffc113f53c7e7924b70d0dd387549ac2984d50388a05c579791f2ab9c4.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa03.glb",
-   "sha256": "1d9b00e00b840e789c15dc11772c4cc9a1b1f44438e6d35529c2952040be7a43",
-   "tamanho": 2929416,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/1d9b00e00b840e789c15dc11772c4cc9a1b1f44438e6d35529c2952040be7a43.gz",
+   "sha256": "878c492923be7c072b9aee2773a267632f8a9934696496fe733683927432c9dc",
+   "tamanho": 3076256,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/878c492923be7c072b9aee2773a267632f8a9934696496fe733683927432c9dc.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Lagoa04.glb",
-   "sha256": "81e28418f17a3da14f869e4471cda0656994856401822b38dfac4c95af6a2723",
-   "tamanho": 2972888,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/81e28418f17a3da14f869e4471cda0656994856401822b38dfac4c95af6a2723.gz",
+   "sha256": "31b28152603c83198545e4020f465bdeceb506c0d9224543c70fab449ca306ca",
+   "tamanho": 3137392,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/31b28152603c83198545e4020f465bdeceb506c0d9224543c70fab449ca306ca.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Deserto/Ilha_Sol.glb",
-   "sha256": "1134947a079f4d998f16ffcef9c7ff34aaa0166088d67b9218f75bfe2d7ddd03",
-   "tamanho": 3299424,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/1134947a079f4d998f16ffcef9c7ff34aaa0166088d67b9218f75bfe2d7ddd03.gz",
+   "sha256": "53573681a8279e0d63d96ccca2924544f2bc9fcd0e8c941b9061eaf6a6f70fd0",
+   "tamanho": 3468340,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/53573681a8279e0d63d96ccca2924544f2bc9fcd0e8c941b9061eaf6a6f70fd0.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Brasil.glb",
-   "sha256": "27b0baa943c04155ca57c0398ac03a224359a6f7348d9baec26796e1d7bb52fc",
+   "sha256": "ed7004d97fc3a73c9109d28ee641a52b00770ad062ecc2b61f54aaa4fe3c0865",
    "tamanho": 2887532,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/27b0baa943c04155ca57c0398ac03a224359a6f7348d9baec26796e1d7bb52fc.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/ed7004d97fc3a73c9109d28ee641a52b00770ad062ecc2b61f54aaa4fe3c0865.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Floresta01.glb",
-   "sha256": "b04b8d09b1e00fd6a93cd2411c45a672886a9111fe40294b2c262ac6ef290fff",
-   "tamanho": 3597828,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/b04b8d09b1e00fd6a93cd2411c45a672886a9111fe40294b2c262ac6ef290fff.gz",
+   "sha256": "687a2e318d522ce2f41b82ab3376c5ddd97b54cbee932f206d8f6980ab4caa2c",
+   "tamanho": 3976508,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/687a2e318d522ce2f41b82ab3376c5ddd97b54cbee932f206d8f6980ab4caa2c.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Floresta02.glb",
-   "sha256": "812ce5f38bcb7f3d9a93cf5561e4254ba6a6426cf4577792c62b82af61dffca3",
-   "tamanho": 3863016,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/812ce5f38bcb7f3d9a93cf5561e4254ba6a6426cf4577792c62b82af61dffca3.gz",
+   "sha256": "874b47cb5f299bd61eca928b1f141cc17b1c44591d4fbd11b4cdc3363bac1736",
+   "tamanho": 4078848,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/874b47cb5f299bd61eca928b1f141cc17b1c44591d4fbd11b4cdc3363bac1736.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_Floresta03.glb",
-   "sha256": "8244b4e1e4954c3fa5df9a81fae3c6195635beed29bddddf9245d0965bc62c87",
-   "tamanho": 4126620,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/8244b4e1e4954c3fa5df9a81fae3c6195635beed29bddddf9245d0965bc62c87.gz",
+   "sha256": "5a25ba6115e57d6c9c4c89b38e5e5d31b11ee03e8e69632c95829a3216534b0d",
+   "tamanho": 4503636,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/5a25ba6115e57d6c9c4c89b38e5e5d31b11ee03e8e69632c95829a3216534b0d.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Floresta/Ilha_MeiaLua.glb",
-   "sha256": "5eedf7afac3d7d66f949bde7d4a132e8ea267128f03c27e09a0294bee92677a5",
-   "tamanho": 2578120,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/5eedf7afac3d7d66f949bde7d4a132e8ea267128f03c27e09a0294bee92677a5.gz",
+   "sha256": "94a291d7bcf605bd176b6a019330757b59b7429ca223ce8d2968ce2c3a4f0916",
+   "tamanho": 3242180,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/94a291d7bcf605bd176b6a019330757b59b7429ca223ce8d2968ce2c3a4f0916.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo01.glb",
-   "sha256": "0deef6ffcc61b2cec1da5d7d0fd26caae67c8ac215f97975f23ca68d8b35d69c",
-   "tamanho": 2201952,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/0deef6ffcc61b2cec1da5d7d0fd26caae67c8ac215f97975f23ca68d8b35d69c.gz",
+   "sha256": "ba24ed56406169fea9423afcbd6c077ddf292330ad684aa859c14d1414eb66c5",
+   "tamanho": 2566276,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/ba24ed56406169fea9423afcbd6c077ddf292330ad684aa859c14d1414eb66c5.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo02.glb",
-   "sha256": "4c5f131450a1e4bad1d9dea285de3982659f68974f0fd458efb5fc280abf4cbf",
-   "tamanho": 2807436,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/4c5f131450a1e4bad1d9dea285de3982659f68974f0fd458efb5fc280abf4cbf.gz",
+   "sha256": "04400de7bd010512a5bec1db53b128d4f636925e341f730c7729014ea66fd08a",
+   "tamanho": 3153540,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/04400de7bd010512a5bec1db53b128d4f636925e341f730c7729014ea66fd08a.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo03.glb",
-   "sha256": "279c11c75ff2ff6b5585cfafcc57592d56061049acb2e176e10482aa6fc9d2ec",
-   "tamanho": 2615516,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/279c11c75ff2ff6b5585cfafcc57592d56061049acb2e176e10482aa6fc9d2ec.gz",
+   "sha256": "b355aa1aa6726856de67393a1210c2f2848303934383ce3867d714e6af31c140",
+   "tamanho": 3143784,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/b355aa1aa6726856de67393a1210c2f2848303934383ce3867d714e6af31c140.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo04.glb",
-   "sha256": "ea20c4ab338f61058e916fb7acc87784116632b001bfb10c4e05f8466360136a",
-   "tamanho": 2208232,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/ea20c4ab338f61058e916fb7acc87784116632b001bfb10c4e05f8466360136a.gz",
+   "sha256": "7d17ddfa67dab5646b73311834d41e8a19bb8eb855412f8f4fc834a7f4da82d9",
+   "tamanho": 2590768,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/7d17ddfa67dab5646b73311834d41e8a19bb8eb855412f8f4fc834a7f4da82d9.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Gelo/Ilha_Gelo05.glb",
-   "sha256": "38d1daaf15c904e70d0ab1f9e104d7ff652e21b5bc60c7c1d189c97bba36e8e6",
-   "tamanho": 2801168,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/38d1daaf15c904e70d0ab1f9e104d7ff652e21b5bc60c7c1d189c97bba36e8e6.gz",
+   "sha256": "63ec060ae605c727bd2ae7de218eb036704077fdcb5c04eeaafd395771779a6c",
+   "tamanho": 3220148,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/63ec060ae605c727bd2ae7de218eb036704077fdcb5c04eeaafd395771779a6c.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono01.glb",
-   "sha256": "008107275cac31b91db86f0d782285bacc68fa6acafa214954e3fc81b0e52833",
-   "tamanho": 2143508,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/008107275cac31b91db86f0d782285bacc68fa6acafa214954e3fc81b0e52833.gz",
+   "sha256": "a5ce38d9874d8128b2637c45c07c1690fa26476fd20cc5592b250de24a2163e4",
+   "tamanho": 2477468,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/a5ce38d9874d8128b2637c45c07c1690fa26476fd20cc5592b250de24a2163e4.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono02.glb",
-   "sha256": "d7bb86ac8d9e567f17c81f913d82351720ec4d9cb937a69a04ebe39469e7797b",
-   "tamanho": 2225836,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/d7bb86ac8d9e567f17c81f913d82351720ec4d9cb937a69a04ebe39469e7797b.gz",
+   "sha256": "f31934631e9aed52864211d7f6d3b75f5d3932ff831b4047601dbaf31b5a1b6b",
+   "tamanho": 2442772,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/f31934631e9aed52864211d7f6d3b75f5d3932ff831b4047601dbaf31b5a1b6b.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono03.glb",
-   "sha256": "f296ef144849057ded52ee2a9ecb15e11ec192c3696cd35f0075f416e4f85c77",
-   "tamanho": 2354432,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/f296ef144849057ded52ee2a9ecb15e11ec192c3696cd35f0075f416e4f85c77.gz",
+   "sha256": "7a2ab3ddf0265c659515c171c2719baffbe47fb413985d6202f9899df5ce98cb",
+   "tamanho": 2673492,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/7a2ab3ddf0265c659515c171c2719baffbe47fb413985d6202f9899df5ce98cb.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono04.glb",
-   "sha256": "b8dec34069ffc6c95ab10c0c385f014351e17d118ccd8e90d99a5bb333f54efb",
-   "tamanho": 1929816,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/b8dec34069ffc6c95ab10c0c385f014351e17d118ccd8e90d99a5bb333f54efb.gz",
+   "sha256": "c709385e21ae41b977facdd691aa027fe70809a174467fb58e36b70425b78563",
+   "tamanho": 2163308,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/c709385e21ae41b977facdd691aa027fe70809a174467fb58e36b70425b78563.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Outono/Ilha_Outono05.glb",
-   "sha256": "2d717c5c231566e5e1fee58612124cd4235992e18876d15c6cc18b2f40da1bbb",
-   "tamanho": 2714232,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/2d717c5c231566e5e1fee58612124cd4235992e18876d15c6cc18b2f40da1bbb.gz",
+   "sha256": "966ea86d28e0bfee8e1297250f621b45a5242dd1b41a7a07761abfb9a55fd077",
+   "tamanho": 3007344,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/966ea86d28e0bfee8e1297250f621b45a5242dd1b41a7a07761abfb9a55fd077.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/assets/models/ilha/Outono/outono.json",
-   "sha256": "3195f2cd963117332e6cc933b46be0a7ff1e7bc0f97ceeb68f2a84bf220f562d",
-   "tamanho": 7120,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/3195f2cd963117332e6cc933b46be0a7ff1e7bc0f97ceeb68f2a84bf220f562d.gz",
+   "sha256": "6a7250e8bdbbe5c88ef8b7fc3daf7371d7d763a17fd48e4fa1f01c0a292a45db",
+   "tamanho": 9020,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/6a7250e8bdbbe5c88ef8b7fc3daf7371d7d763a17fd48e4fa1f01c0a292a45db.gz",
    "gz": true
   },
   {
@@ -2639,13 +2639,6 @@
    "gz": true
   },
   {
-   "caminho": "resources/app/web/assets/pesca/VaraDaIlha.glb",
-   "sha256": "c9680615eb466abfbb0bc751c0899ecbabfad03daf139503876b2570a087245a",
-   "tamanho": 65004,
-   "url": "https://github.com/firedrag1010/bird-isle-releases/releases/download/v0.3.0/c9680615eb466abfbb0bc751c0899ecbabfad03daf139503876b2570a087245a.gz",
-   "gz": true
-  },
-  {
    "caminho": "resources/app/web/assets/pesca/album.webp",
    "sha256": "ce29353ab683818b814db004912ffa616297943e10c91259731f940cf7a69911",
    "tamanho": 92324,
@@ -3403,16 +3396,16 @@
   },
   {
    "caminho": "resources/app/web/game.js",
-   "sha256": "f67b98c6aff28513c15c963d5158691055eeedf02fba26a9f3f93b27292a7015",
-   "tamanho": 2390266,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/f67b98c6aff28513c15c963d5158691055eeedf02fba26a9f3f93b27292a7015.gz",
+   "sha256": "7a58a38dc544fc5f1c8705511197fa51ea958c4bf9a1c0bbd5df0e6abb974873",
+   "tamanho": 2462282,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/7a58a38dc544fc5f1c8705511197fa51ea958c4bf9a1c0bbd5df0e6abb974873.gz",
    "gz": true
   },
   {
    "caminho": "resources/app/web/index.html",
-   "sha256": "fc0615708a22afb885e8af9f4f6e289482b8f3d0feba56b8f026cfd500adb2e0",
-   "tamanho": 27358,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.37.0/fc0615708a22afb885e8af9f4f6e289482b8f3d0feba56b8f026cfd500adb2e0.gz",
+   "sha256": "6a896bc2e917a178210c013fd890339796fc2442076a9e40164b40867e2ddb68",
+   "tamanho": 27441,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/6a896bc2e917a178210c013fd890339796fc2442076a9e40164b40867e2ddb68.gz",
    "gz": true
   },
   {
@@ -3438,9 +3431,9 @@
   },
   {
    "caminho": "resources/app/web/styles.css",
-   "sha256": "d6ca523a99ec754b5aff3f51b2a6851410df3fbbc7acf300b93f6efd31ec72dd",
-   "tamanho": 189309,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.38.0/d6ca523a99ec754b5aff3f51b2a6851410df3fbbc7acf300b93f6efd31ec72dd.gz",
+   "sha256": "f1aefcd5276909309b1d988b7bbecc0b9abcb087f067e63396cf12423fc1e37d",
+   "tamanho": 190379,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.39.0/f1aefcd5276909309b1d988b7bbecc0b9abcb087f067e63396cf12423fc1e37d.gz",
    "gz": true
   },
   {
