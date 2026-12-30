@@ -1,16 +1,16 @@
 {
  "jogo": "Bird Isle",
- "versao": "1.41.0",
- "data": "2026-12-29T02:05:08.586Z",
+ "versao": "1.42.0",
+ "data": "2026-12-30T20:49:04.930Z",
  "executavel": "Bird Isle.exe",
- "notas": "A beta abre com o mundo de antes e, quando a cutscene acaba, todos passam juntos para o mundo novo. Owner: painel, aba Adm Abuse, Cutscene e mundo novo, com ensaio só para você.",
- "anterior": "1.40.1",
+ "notas": "Show novo no Adm Abuse: Noite dos Meteoros, no painel em Qual show. O nome do nitatas sai em vermelho no anúncio global.",
+ "anterior": "1.41.0",
  "arquivos": [
   {
    "caminho": "Bird Isle.exe",
-   "sha256": "ca6d5396ef6120173eb4058367fb3dbefaa0b0a091995ba3634eadb61494e1d1",
+   "sha256": "6b8e8c4735b180ba1d2f93360133bbb38b7efff5bf6d408b738695de369791b2",
    "tamanho": 250901504,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.41.0/ca6d5396ef6120173eb4058367fb3dbefaa0b0a091995ba3634eadb61494e1d1.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.42.0/6b8e8c4735b180ba1d2f93360133bbb38b7efff5bf6d408b738695de369791b2.gz",
    "gz": true
   },
   {
@@ -484,9 +484,9 @@
   },
   {
    "caminho": "resources/app/package.json",
-   "sha256": "ba181151224ed7d49908d25efc40b775502c8902d9aff4b6e787fc93eab7a3fc",
+   "sha256": "8fc0fca1132211926890eaa1937689cdf065a195ddd77dc8dbcab582a02665a3",
    "tamanho": 446,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.41.0/ba181151224ed7d49908d25efc40b775502c8902d9aff4b6e787fc93eab7a3fc.gz",
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.42.0/8fc0fca1132211926890eaa1937689cdf065a195ddd77dc8dbcab582a02665a3.gz",
    "gz": true
   },
   {
@@ -498,9 +498,9 @@
   },
   {
    "caminho": "resources/app/web/antes.js",
-   "sha256": "c2c1bc1701649bb5ef4adf5596132fb19e472393d7c2184966b20cd3cda8fadf",
-   "tamanho": 2411299,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.41.0/c2c1bc1701649bb5ef4adf5596132fb19e472393d7c2184966b20cd3cda8fadf.gz",
+   "sha256": "e8f68a21c3fd989b54aa0f01a4dbfeae43d7a5d35b36e2c5583759eb40e7c09d",
+   "tamanho": 2428718,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.42.0/e8f68a21c3fd989b54aa0f01a4dbfeae43d7a5d35b36e2c5583759eb40e7c09d.gz",
    "gz": true
   },
   {
@@ -3613,9 +3613,9 @@
   },
   {
    "caminho": "resources/app/web/game.js",
-   "sha256": "09f9d555b5e0ea6790bfb9affe99f7e483b7f5e28da68808ae2255b41de31317",
-   "tamanho": 2475250,
-   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.41.0/09f9d555b5e0ea6790bfb9affe99f7e483b7f5e28da68808ae2255b41de31317.gz",
+   "sha256": "3ca0ea4a558cb602a3512d92ccb4133ebcb4f2cbb3b6c6ce3b22cdbf82b199c3",
+   "tamanho": 2492620,
+   "url": "https://github.com/falcon-gg/bird-isle-releases/releases/download/v1.42.0/3ca0ea4a558cb602a3512d92ccb4133ebcb4f2cbb3b6c6ce3b22cdbf82b199c3.gz",
    "gz": true
   },
   {
